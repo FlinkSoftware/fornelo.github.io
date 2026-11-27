@@ -40,8 +40,9 @@ iOS. Voor de andere activiteiten van Flink Software geldt de privacyverklaring o
 De website `fornelo.nl` geeft alleen informatie over Fornelo. Ze houdt geen bezoekersstatistieken bij, heeft geen
 formulieren, zet geen cookies en laadt niets van andere partijen: de lettertypen, afbeeldingen en video's komen van
 de website zelf. De website draait bij dezelfde hostingpartij als de app, in Nederland. Zoals bij elke website ziet
-de server je IP-adres en je browser wanneer je een pagina opvraagt; dat komt in het toegangslog, dat we 14 dagen
-bewaren. Wat de website in je browser bewaart, staat in §5.
+de server je IP-adres en je browser wanneer je een pagina opvraagt; die bewaren we niet. Het log van de website
+bevat alleen het tijdstip, de pagina en of het lukte. Wat de website in je
+browser bewaart, staat in §5.
 
 ## 2. Welke gegevens we verwerken, waarvoor en op welke grond
 
@@ -132,7 +133,7 @@ apps koop je bij Apple of Google, die dan de verkoper zijn en je gegevens onder 
 | Apparaten waarop je bent ingelogd: omschrijving van het toestel, browser, IP-adres, laatst gebruikt | Je een lijst van je apparaten tonen waarmee je een apparaat kunt uitloggen | Gerechtvaardigd belang (beveiliging) |
 | Technische logs van onze servers: tijdstip, wat er gebeurde, het interne nummer van je account en gebruiker | Storingen vinden en oplossen | Gerechtvaardigd belang (een werkende dienst) |
 | Het toegangslog: je IP-adres, je browser of toestel, welke pagina of functie je opvroeg en wanneer | Storingen en misbruik vinden | Gerechtvaardigd belang (een werkende, veilige dienst) |
-| Wijzigingen die een beheerder van Flink Software aan een account aanbrengt | Verantwoording | Gerechtvaardigd belang |
+| Wat een beheerder van Flink Software aan een account wijzigt of ervan inziet; en, als we een account bij misbruik of een overname blokkeren, sinds wanneer en waarom | Verantwoording, en je account beschermen | Gerechtvaardigd belang |
 
 We schrijven geen e-mailadressen, namen of recepten in de logs, en een link met een geheime code erin (een deellink,
 een link uit een mail) komt zonder die code in het toegangslog. Een foutmelding van een leverancier (bijvoorbeeld
