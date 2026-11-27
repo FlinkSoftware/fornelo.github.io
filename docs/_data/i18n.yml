@@ -183,7 +183,7 @@ nl:
   pricing:
     title_prefix: "Eerlijke"
     title_highlight: "prijzen"
-    intro: "Beginnen is gratis, voor altijd. Een abonnement geeft je meer AI-scans per maand, en met Familie kook je samen in één receptenboek. Alle prijzen inclusief btw."
+    intro: "Beginnen is gratis. Een abonnement geeft je meer AI-scans per maand, en met Familie kook je samen in één receptenboek. Alle prijzen inclusief btw."
     popular: "Meest gekozen"
     plans:
       - name: "Gratis"
@@ -536,7 +536,7 @@ en:
   pricing:
     title_prefix: "Fair"
     title_highlight: "pricing"
-    intro: "Starting is free, forever. A subscription gives you more AI scans a month, and with Family you cook together in one recipe book. All prices include VAT."
+    intro: "Starting is free. A subscription gives you more AI scans a month, and with Family you cook together in one recipe book. All prices include VAT."
     popular: "Most popular"
     plans:
       - name: "Free"

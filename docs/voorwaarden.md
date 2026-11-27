@@ -136,9 +136,10 @@ Een paar woorden die we steeds gebruiken:
 
 1. Met een eenmalige aankoop betaal je één keer en houdt je receptenboek het gekozen abonnement **zolang wij Fornelo
    aanbieden**. Er wordt niets verlengd en nooit meer iets afgeschreven.
-2. **Wij garanderen minstens 3 jaar**, gerekend vanaf de dag van je aankoop. Stoppen we binnen die 3 jaar met
-   Fornelo, dan krijg je een evenredig deel van je aankoopbedrag terug: het bedrag, gedeeld door 36, maal het aantal
-   volle maanden dat er van de 3 jaar nog over was.
+2. **Wij garanderen minstens 3 jaar**, gerekend vanaf de dag waarop je aankoop ingaat. Dat is de dag van betalen,
+   of, als je al een abonnement had, de dag waarop de periode afloopt waarvoor je daarvoor had betaald. Stoppen we
+   binnen die 3 jaar met Fornelo, dan krijg je een evenredig deel van je aankoopbedrag terug: het bedrag, gedeeld
+   door 36, maal het aantal volle maanden dat er van de 3 jaar nog over was.
 3. De aankoop geldt voor het abonnement zoals het is beschreven op het moment van kopen (artikel 5). Nieuwe functies
    die we later tegen betaling aanbieden, horen er niet vanzelf bij.
 4. De aankoop hoort bij jouw receptenboek en is niet over te dragen aan iemand anders.
@@ -154,7 +155,8 @@ Een paar woorden die we steeds gebruiken:
    aankoop afziet, bijvoorbeeld per e-mail aan support@fornelo.nl. We bevestigen je herroeping per e-mail, met datum
    en tijd.
 3. **Wat je terugkrijgt.** Je krijgt het hele bedrag terug dat je voor de aankoop hebt betaald, ook als je het
-   abonnement al een paar dagen had. We betalen binnen 14 dagen terug, via het
+   abonnement al een paar dagen had. Stapte je over naar een duurder abonnement, dan is dat wat de overstap je
+   kostte. We betalen binnen 14 dagen terug, via het
    betaalmiddel waarmee je betaalde.
 4. **Na de herroeping** heeft je receptenboek weer wat het vóór de aankoop had: het gratis abonnement, of het
    abonnement dat je daarvoor had. Dat laatste loopt dan tot het einde van de periode waarvoor je had betaald en

@@ -64,4 +64,5 @@ Handtekening (alleen als je dit formulier op papier instuurt): .................
   proefperiode. Opzeggen tijdens de proefperiode kost niets en doe je ook onder Instellingen › Abonnement.
 - **Eenmalige aankoop die meteen is ingegaan.** Daarvoor heb je bij het betalen uitdrukkelijk afstand gedaan van je
   herroepingsrecht; die aankoop kun je niet herroepen.
-- **Terugbetaling.** We betalen binnen 14 dagen na je herroeping terug, via het betaalmiddel waarmee je betaalde.
+- **Terugbetaling.** We betalen het volledige bedrag binnen 14 dagen na je herroeping terug, via het betaalmiddel
+  waarmee je betaalde.

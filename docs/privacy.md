@@ -69,9 +69,8 @@ Leden van hetzelfde receptenboek zien elkaars naam, e-mailadres en profielfoto.
 | Je boodschappenlijst, je vaste voorraad, je recente zoekopdrachten en je laatst bekeken recepten | De boodschappenlijst, "wat heb ik in huis?" en zoeken | Uitvoering van de overeenkomst |
 | Het aantal scans dat je receptenboek deze maand gebruikte en wie een scan startte | De scanlimiet van je abonnement bijhouden | Uitvoering van de overeenkomst |
 
-Foto's worden op je toestel verkleind voordat ze worden verstuurd, en daarbij verdwijnt de informatie die je camera
-erin zet, zoals de plek waar de foto is genomen. Een foto die al klein is (tot 2 MB), gaat ongewijzigd naar ons, met
-die informatie erin.
+Elke foto wordt op je toestel opnieuw opgeslagen voordat hij wordt verstuurd. Daarbij verdwijnt de informatie die je
+camera erin zet, zoals de plek waar en het moment waarop de foto is genomen, en het toestel waarmee.
 
 ### 2.3 Het AI-model dat je foto's leest
 
@@ -108,8 +107,7 @@ meer van jou. Je kunt Fornelo volledig gebruiken zonder deze toestemming.
 
 Een recept deel je met een link. **Iedereen die de link heeft, ziet het recept zonder in te loggen**: de tekst, de
 tags, de foto's van het gerecht en de naam van je receptenboek. De foto's van de gescande pagina's en de uitgelezen
-ruwe tekst worden nooit gedeeld. Een link werkt tot de datum die je kiest of tot je hem intrekt, en hoe dan ook niet
-langer dan 30 dagen.
+ruwe tekst worden nooit gedeeld. Een link werkt 30 dagen, of korter als je hem eerder intrekt.
 
 Wie een gedeeld recept bewaart, krijgt een eigen kopie. Die blijft bestaan als jij de link intrekt of je account
 verwijdert.
@@ -265,8 +263,8 @@ en daarom vragen we geen toestemming met een cookiebanner.
 
 **In de apps** staat een kopie van je receptenboek, zodat je recepten ook zonder internet kunt lezen, plus je
 instellingen, je meldingen, de wachtrij van scans en je inlog (in de beveiligde opslag van je toestel). Als je
-uitlogt, wordt dat van je toestel gewist. Op een iPhone kan de kopie van je receptenboek meegaan in je eigen
-iCloud-back-up.
+uitlogt, wordt dat van je toestel gewist. Die kopie zit niet in de back-up van je toestel bij Apple (iCloud) of
+Google: zet je een back-up terug, dan log je opnieuw in en wordt je receptenboek opnieuw opgehaald.
 
 ## 6. Hoe we je gegevens beveiligen
 
