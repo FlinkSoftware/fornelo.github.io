@@ -1,0 +1,11 @@
+# The image is built from what Jekyll reads and nothing else (Dockerfile)
+.git
+.github
+.idea
+.claude
+node_modules
+resources
+_site
+vendor
+.bundle
+.jekyll-cache
