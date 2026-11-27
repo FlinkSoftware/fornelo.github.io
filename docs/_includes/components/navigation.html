@@ -37,7 +37,7 @@
     <div class="hidden lg:flex lg:flex-1 lg:justify-end lg:items-center lg:gap-3">
         {% include components/theme-toggle.html %}
         <a href="{{ site.app_url }}/login" class="px-5 py-2 body-small text-gray-700 hover:text-primary transition-colors">{{ i18n.nav.sign_in }}</a>
-        <a href="{{ site.app_url }}/register" data-sign-up class="button-primary rounded-lg bg-primary px-6 py-2.5 shadow-sm hover:bg-primary-hover transition-colors">{{ i18n.nav.sign_up }}</a>
+        <a href="{{ site.app_url }}/register" class="button-primary rounded-lg bg-primary px-6 py-2.5 shadow-sm hover:bg-primary-hover transition-colors">{{ i18n.nav.sign_up }}</a>
     </div>
 </nav>
 <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
@@ -72,7 +72,7 @@
                         <span data-theme-label>{{ i18n.nav.theme_dark }}</span>
                     </button>
                     <a href="{{ site.app_url }}/login" class="-mx-3 block rounded-lg px-3 py-2.5 body text-gray-700 hover:bg-gray-50 hover:text-primary transition-colors">{{ i18n.nav.sign_in }}</a>
-                    <a href="{{ site.app_url }}/register" data-sign-up class="button-primary w-full rounded-lg px-3 py-3 text-center bg-primary hover:bg-primary-hover transition-colors">{{ i18n.nav.sign_up }}</a>
+                    <a href="{{ site.app_url }}/register" class="button-primary w-full rounded-lg px-3 py-3 text-center bg-primary hover:bg-primary-hover transition-colors">{{ i18n.nav.sign_up }}</a>
                 </div>
             </div>
         </div>

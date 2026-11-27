@@ -9,9 +9,19 @@ default_lang: nl
 locale: nl_NL
 twitter:
   card: summary_large_image
-# Google Analytics: leave empty to load nothing
-google_analytics_id: ""
-# The web app: sign-up, sign-in, pricing and the legal pages live there
+# The company behind Fornelo, as a site that sells has to name it (art. 3:15d BW): the footer and the structured
+# data use it. The same details as on flinksoftware.com and in the app's legal pages
+company:
+  name: "Flink Software B.V."
+  street: "Hollandiaweg 3"
+  postal_code: "6541 BL"
+  city: "Nijmegen"
+  kvk: "94025711"
+  vat_id: "NL866609209B01"
+# The legal pages (/privacy/, /voorwaarden/, /herroepingsformulier/) say they are a draft and stay out of search
+# engines while this is true. Set it to false once a lawyer has approved the text
+legal_draft: true
+# The web app: sign-up, sign-in and pricing live there
 app_url: "https://fornelo.app"
 baseurl: ""
 url: "https://fornelo.nl"

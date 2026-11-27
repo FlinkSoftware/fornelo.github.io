@@ -25,7 +25,7 @@
                     <li class="flex gap-2 items-start"><span class="text-primary font-bold flex-shrink-0">✓</span> <span>{{ bullet }}</span></li>
                     {% endfor %}
                 </ul>
-                <a href="{{ site.app_url }}/register" data-sign-up
+                <a href="{{ site.app_url }}/register"
                     class="button-primary mt-8 block rounded-lg px-5 md:px-3 lg:px-5 py-2.5 sm:py-3 text-center transition-all {% if plan.highlighted %}bg-primary hover:bg-primary-hover shadow-lg{% else %}bg-gray-900 hover:bg-black{% endif %}">{{ plan.cta }}</a>
             </div>
             {% endfor %}

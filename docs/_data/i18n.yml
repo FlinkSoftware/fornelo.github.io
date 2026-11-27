@@ -295,14 +295,19 @@ nl:
     band_text: "Een vriendin, je zus, de buurman met die kast vol kookboeken: stuur Fornelo door. Dan staan hun recepten straks ook op één plek."
     band_share_text: "Fornelo: maak een foto van een recept en het staat in je receptenboek, doorzoekbaar en op de boodschappenlijst."
 
+  legal:
+    draft: "Concept: deze tekst is nog niet definitief."
+
   footer:
     copy: "Het receptenboek dat je kookboeken leest. Maak een foto, en het recept staat op al je apparaten."
     made_by: "Fornelo is een product van"
     legal:
-      - label: "Gebruiksvoorwaarden"
-        href: "/voorwaarden"
-      - label: "Privacybeleid"
-        href: "/privacy"
+      - label: "Algemene voorwaarden"
+        href: "/voorwaarden/"
+      - label: "Privacyverklaring"
+        href: "/privacy/"
+      - label: "Herroepingsformulier"
+        href: "/herroepingsformulier/"
     ideas:
       link: "Ideeën & suggesties"
       title: "Ideeën en suggesties"
@@ -332,10 +337,11 @@ nl:
         href: "/register"
       - label: "Abonnementen"
         href: "/pricing"
-      - label: "Herroepingsformulier"
-        href: "/herroepingsformulier"
     company_title: "Over ons"
     company_text: "Fornelo wordt gemaakt door Flink Software B.V. in Nederland. Klein team, grote kookboekenkast."
+    company_country: "Nederland"
+    company_kvk: "KVK"
+    company_vat: "Btw-id"
     language_title: "Taal"
     languages:
       - label: "Nederlands"
@@ -642,14 +648,20 @@ en:
     band_text: "A friend, your sister, the neighbour with that shelf full of cookbooks: pass Fornelo on. Then their recipes will be in one place too."
     band_share_text: "Fornelo: take a photo of a recipe and it is in your recipe book, searchable and on the shopping list."
 
+  legal:
+    draft: "Draft: this text is not final yet."
+
   footer:
     copy: "The recipe book that reads your cookbooks. Take a photo, and the recipe is on all your devices."
     made_by: "Fornelo is a product of"
+    # The legal pages exist in Dutch only so far: these lead to the Dutch pages until the English ones are written
     legal:
-      - label: "Terms of use"
-        href: "/voorwaarden"
-      - label: "Privacy policy"
-        href: "/privacy"
+      - label: "General terms (Dutch)"
+        href: "/voorwaarden/"
+      - label: "Privacy statement (Dutch)"
+        href: "/privacy/"
+      - label: "Withdrawal form (Dutch)"
+        href: "/herroepingsformulier/"
     ideas:
       link: "Ideas & suggestions"
       title: "Ideas and suggestions"
@@ -679,10 +691,11 @@ en:
         href: "/register"
       - label: "Subscriptions"
         href: "/pricing"
-      - label: "Withdrawal form"
-        href: "/herroepingsformulier"
     company_title: "About us"
     company_text: "Fornelo is made by Flink Software B.V. in the Netherlands. Small team, large cookbook shelf."
+    company_country: "The Netherlands"
+    company_kvk: "Chamber of Commerce (KVK)"
+    company_vat: "VAT ID"
     language_title: "Language"
     languages:
       - label: "Nederlands"

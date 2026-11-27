@@ -456,3 +456,4 @@ html {
 /* Typography and accessibility, appended so they keep their precedence */
 @import "./typography.css";
 @import "./accessibility.css";
+@import "./legal.css";

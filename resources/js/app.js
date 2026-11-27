@@ -260,41 +260,6 @@
   }
 })();
 
-// Where visitors come from: the first source (utm_source, else the site that linked here) is kept, first touch
-// wins, and goes along on every sign-up link so the app knows how someone found Fornelo.
-(function(){
-  const SOURCE = 'fornelo-source';
-  function read(key){
-    try { return JSON.parse(localStorage.getItem(key)); } catch (error) { return null; }
-  }
-  function write(key, value){ try { localStorage.setItem(key, JSON.stringify(value)); } catch (error) { /* private mode */ } }
-  function setupSource(){
-    const params = new URLSearchParams(window.location.search);
-    if (!read(SOURCE)) {
-      let source = params.get('utm_source');
-      if (!source && document.referrer) {
-        try {
-          const host = new URL(document.referrer).hostname.replace(/^www\./, '');
-          if (host && host !== window.location.hostname) source = host;
-        } catch (error) { /* no usable referrer */ }
-      }
-      if (source) write(SOURCE, { value: source.trim().toLowerCase().slice(0, 64) });
-    }
-    const first = read(SOURCE);
-    if (!first || !first.value) return;
-    document.querySelectorAll('a[data-sign-up]').forEach((link) => {
-      const url = new URL(link.href);
-      url.searchParams.set('source', first.value);
-      link.href = url.toString();
-    });
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', setupSource);
-  } else {
-    setupSource();
-  }
-})();
-
 // Light or dark: the toggle in the navigation flips the class on <html> and remembers the choice in localStorage
 // ("theme"); the layout's head applies that choice before the first paint. Without a choice the page follows the
 // system setting, and keeps following it when that changes.

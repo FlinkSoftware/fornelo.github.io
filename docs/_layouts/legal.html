@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% comment %}The legal pages: long text written as Markdown (scripts/legal-pages.mjs), so ".legal" styles the
+elements by tag (resources/css/legal.css). While site.legal_draft is on, the page says it is a draft and the default
+layout keeps it out of search engines.{% endcomment %}
+{% assign lang = page.lang | default: site.default_lang | default: 'nl' %}
+{% assign i18n = site.data.i18n[lang] %}
+<article class="legal mx-auto max-w-3xl px-6 py-16 sm:py-20 lg:px-8">
+    {% if site.legal_draft %}
+    <p class="legal-draft" role="note">{{ i18n.legal.draft }}</p>
+    {% endif %}
+    <h1 class="heading-2">{{ page.title }}</h1>
+    {{ content }}
+</article>

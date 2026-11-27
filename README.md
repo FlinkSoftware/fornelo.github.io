@@ -1,8 +1,8 @@
 # Fornelo marketing site
 
 The Jekyll site for GitHub Pages that tells what Fornelo is: Dutch at `/`, English at `/en/`. The app itself lives
-at https://fornelo.app (sign-up, sign-in, pricing, the legal pages); `app_url` in `_config.yml` is where every button
-points. The site is served on https://fornelo.nl (`url` in `_config.yml`, `docs/CNAME`).
+at https://fornelo.app (sign-up, sign-in, pricing); `app_url` in `_config.yml` is where every button
+points. The legal pages are here, and the app links to them (Legal pages below). The site is served on https://fornelo.nl (`url` in `_config.yml`, `docs/CNAME`).
 
 ## Local development
 
@@ -48,6 +48,20 @@ when one changes.
 
 The hero's examples and the cut-outs in the features section are drawn in HTML (`docs/_includes/mocks/`), so
 there are no screenshots to keep up to date.
+
+### Legal pages
+The privacy statement (`/privacy/`), the general terms (`/voorwaarden/`) and the withdrawal form
+(`/herroepingsformulier/`) are written and reviewed as drafts in the app's repository (`5. legal/` in Fornelo), with
+notes for the lawyer in them. `scripts/legal-pages.mjs` writes the pages from those drafts, without the notes and the
+list of open points; the pages are committed like the built CSS. After a draft changed:
+
+```bash
+node scripts/legal-pages.mjs "../Fornelo/5. legal"
+```
+
+The pages use the `legal` layout and `resources/css/legal.css`. While `legal_draft` in `_config.yml` is true they
+say they are a draft and carry `noindex`; they are not in the sitemap until they are final and exist in English.
+The web app, the mobile apps and the mails link to these addresses, so a page that moves has to move there too.
 
 ## Deploying with GitHub Pages
 The workflow in `.github/workflows/pages.yml` builds the site from the repository root (the root `_config.yml` points
