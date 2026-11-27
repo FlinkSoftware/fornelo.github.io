@@ -149,13 +149,13 @@ Een paar woorden die we steeds gebruiken:
 
 1. Je mag een aankoop op de website **binnen 14 dagen na de betaling** zonder reden ongedaan maken.
 2. **Zo doe je dat.** In de web-app onder Instellingen › Abonnement staat tijdens de bedenktijd de knop "Hier
-   de overeenkomst ontbinden"; je bevestigt daarna één keer. Je mag ook het
+   de overeenkomst herroepen"; je bevestigt daarna één keer. Je mag ook het
    [modelformulier voor herroeping](https://fornelo.nl/herroepingsformulier/) gebruiken of ons op een andere manier duidelijk laten weten dat je van de
    aankoop afziet, bijvoorbeeld per e-mail aan support@fornelo.nl. We bevestigen je herroeping per e-mail, met datum
    en tijd.
-3. **Wat je terugkrijgt.** Je abonnement gaat op jouw verzoek meteen in. Daarom krijg je bij herroeping terug wat er
-   van de betaalde periode nog over is: we houden alleen het deel in voor de dagen dat je het abonnement al had.
- We betalen binnen 14 dagen terug, via het betaalmiddel waarmee je betaalde.
+3. **Wat je terugkrijgt.** Je krijgt het hele bedrag terug dat je voor de aankoop hebt betaald, ook als je het
+   abonnement al een paar dagen had. We betalen binnen 14 dagen terug, via het
+   betaalmiddel waarmee je betaalde.
 4. **Na de herroeping** heeft je receptenboek weer wat het vóór de aankoop had: het gratis abonnement, of het
    abonnement dat je daarvoor had. Dat laatste loopt dan tot het einde van de periode waarvoor je had betaald en
    verlengt niet meer.
@@ -165,7 +165,7 @@ Een paar woorden die we steeds gebruiken:
    betalen uitdrukkelijk om daarmee in te stemmen en te bevestigen dat je daarmee je herroepingsrecht verliest. Geef
    je die toestemming, dan kun je de aankoop niet herroepen.
 7. **Eenmalige aankoop die later ingaat.** Koop je een eenmalige aankoop die pas ingaat als je lopende periode
-   afloopt, dan kun je haar binnen 14 dagen na de betaling herroepen en krijg je het hele bedrag terug.
+   afloopt, dan kun je haar binnen 14 dagen na de betaling herroepen, zoals elke andere aankoop.
 
 ## 11. Kopen in de apps
 
