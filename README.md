@@ -1,34 +1,41 @@
 # Fornelo marketing site
 
-The Jekyll site for GitHub Pages that tells what Fornelo is: Dutch at `/`, English at `/en/`. The app itself lives
-at https://fornelo.app (sign-up, sign-in, pricing); `app_url` in `_config.yml` is where every button
-points. The legal pages are here, and the app links to them (Legal pages below). The site is served on https://fornelo.nl (`url` in `_config.yml`, `docs/CNAME`).
+The Jekyll site that tells what Fornelo is: Dutch at `/`, English at `/en/`. The app itself lives at
+https://fornelo.app (sign-up, sign-in, pricing); `app_url` in `_config.yml` is where every button points. The legal
+pages are here, and the app links to them (Legal pages below). The site is served on https://fornelo.nl (`url` in
+`_config.yml`), from a server of our own beside the app and not from GitHub Pages (Where it runs below).
 
 ## Local development
 
 ### Prerequisites
-- Ruby 3.3, the same as the GitHub Actions build (`brew install ruby@3.3`), or Docker.
+- Ruby 3.3, the same as the image's build (`brew install ruby@3.3`), or Docker.
 - Node.js, or Docker.
 
 ### Jekyll
 ```bash
 export PATH="/opt/homebrew/opt/ruby@3.3/bin:/opt/homebrew/lib/ruby/gems/3.3.0/bin:$PATH"
+export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8   # without a UTF-8 locale the build stops at the first é
 gem install bundler:2.5.22
 bundle install
 bundle exec jekyll serve
 # Open http://127.0.0.1:4000
 ```
 
-Without Ruby on the Mac, Docker works too (Ruby 3.1 on Linux: the locked nokogiri has no build for 3.3). The gems
-are kept in the `fornelo-site-gems` volume:
+Without Ruby on the Mac, Docker works too. The gems are kept in the `fornelo-site-gems-3.3` volume (a volume
+filled by another Ruby image makes Bundler rewrite `Gemfile.lock`, which `BUNDLE_FROZEN` refuses); three of them
+are compiled, hence `build-base`:
 ```bash
-docker run --rm -p 4000:4000 -v "$PWD":/srv -v fornelo-site-gems:/usr/local/bundle -w /srv ruby:3.1 bash -c "gem install bundler:2.5.22 -N && bundle _2.5.22_ install && bundle _2.5.22_ exec jekyll serve --host 0.0.0.0"
+docker run --rm -p 4000:4000 -e LANG=C.UTF-8 -e BUNDLE_FROZEN=true -v "$PWD":/srv -v fornelo-site-gems-3.3:/usr/local/bundle -w /srv ruby:3.3-alpine sh -c "apk add --no-cache build-base && bundle install && bundle exec jekyll serve --host 0.0.0.0"
 ```
+
+The Gemfile is Jekyll 3.9 with `jekyll-seo-tag` and nothing of GitHub's: the `github-pages` gem added a theme, a
+feed and `jekyll-github-metadata`, which stops the build with "No repo name found" wherever it cannot tell which
+GitHub repository it is in.
 
 ### CSS, JavaScript and assets
 The layout inlines `docs/_includes/app.min.css`, built with Tailwind CLI v4 from `resources/css/app.css`; the
 JavaScript is minified from `resources/js/app.js` to `docs/js/app.js`; the fonts and images are copied from
-`resources/` to `docs/`. All three outputs are committed, GitHub Pages only runs Jekyll.
+`resources/` to `docs/`. All three outputs are committed: the image's build only runs Jekyll.
 
 ```bash
 npm install
@@ -63,9 +70,53 @@ The pages use the `legal` layout and `resources/css/legal.css`. While `legal_dra
 say they are a draft and carry `noindex`; they are not in the sitemap until they are final and exist in English.
 The web app, the mobile apps and the mails link to these addresses, so a page that moves has to move there too.
 
-## Deploying with GitHub Pages
-The workflow in `.github/workflows/pages.yml` builds the site from the repository root (the root `_config.yml` points
-Jekyll at `docs/`) and deploys it. In the repository's Settings › Pages, set **Source** to **GitHub Actions**.
+## Where it runs
+At TransIP in the Netherlands, on the server that runs the app: first the test server, later production. Not on
+GitHub Pages — GitHub is in the United States and would log the address of everyone who reads the privacy
+statement, and that statement says the site runs at the app's host, loads nothing from other parties and keeps no
+record of who visits. Nothing is deployed from this repository by itself: there is no Pages workflow and no
+`docs/CNAME` any more.
+
+The server builds the site's image from a commit of this repository and serves it under a host of its own, behind
+the Caddy that already terminates TLS for the app. The steps — the DNS record, the commands on the server, going
+back to an earlier version — are in the app's repository: `deployments/compose/README.md`, "The website"
+(`build-website.sh [ref]`, then `update.sh`). A change here reaches the site when someone builds it there.
+
+### The image
+`Dockerfile` builds the site with Jekyll and puts the result in an unprivileged nginx on port 8080 (`server/`):
+
+```bash
+docker build -t fornelo/website .
+docker run --rm -p 8080:8080 fornelo/website   # http://localhost:8080, as the server serves it
+```
+
+Everything about serving the site is in the image, so it is the same wherever it runs; whoever is in front adds
+TLS, the host name and the redirect from `www`:
+
+- **Nothing from another host.** The build runs `scripts/check-self-contained.rb` on Jekyll's output and fails
+  when a page, a stylesheet or the script would make the browser fetch from anywhere else (a font, an embedded
+  video, a counter); the `Content-Security-Policy` header tells the browser the same. Whatever is added to the site
+  has to be served by the site.
+- **No record of the visitor.** The access log has the time, the method, the path (a query string only as `?***`),
+  the status, the size and the duration — no address, no browser, no referrer — and nginx's error log, which names
+  the client, is off below `crit`.
+- **Headers:** the ones the app's gateway sets (`X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`,
+  `Strict-Transport-Security`), plus the policy above.
+- **Caching:** pages, `app.js` and the manifest are asked for again every time (`no-cache`, answered 304 when
+  unchanged); fonts, images and videos may be kept a day. A year and `immutable` is only for a file with a hash of
+  its content in its name (`app.3f9c2a1b.js`), which no file has yet.
+- **The 404 page** is the site's own (`docs/404.html`), gzip for text, `/healthz` for a probe.
+- **`WEBSITE_NOINDEX=true`** in the container's environment sends `X-Robots-Tag: noindex, nofollow` with every
+  response: for a test host, whatever the pages say themselves. The legal pages carry their own `noindex` while
+  `legal_draft` is true.
+
+The container runs as a non-root user and needs nothing writable but `/tmp`.
+
+### Checks
+`scripts/test-image.sh` builds the image, runs it the way a cluster would (read-only root filesystem, no
+capabilities), asks for a page, a legal page, a font and a page that is not there, and reads the headers and the
+log. `.github/workflows/build.yml` runs it on every pull request; run it locally after changing `server/` or the
+`Dockerfile`.
 
 ## Screenshots
 The screenshots under `resources/images/fornelo/` are the real app, in two local test recipe books: "Keuken van Sanne"

@@ -26,7 +26,7 @@ app_url: "https://fornelo.app"
 baseurl: ""
 url: "https://fornelo.nl"
 
-# GitHub Pages safe plugins
+# Plugins: the Gemfile's jekyll_plugins group
 plugins:
   - jekyll-seo-tag
 
