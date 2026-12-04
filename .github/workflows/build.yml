@@ -1,0 +1,25 @@
+# Nothing is deployed from here: GitHub Pages publishes the site from main (pages.yml). This only shows on a pull
+# request that the image for a server of our own (README.md, "The image") still builds — Jekyll, and the check that
+# the pages load nothing from another host — and serves the site as it should: the headers, the 404 page, a log
+# without the visitor in it (scripts/test-image.sh).
+name: Build
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  image:
+    name: The image builds and serves the site
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: scripts/test-image.sh

@@ -39,9 +39,10 @@ iOS. Voor de andere activiteiten van Flink Software geldt de privacyverklaring o
 
 De website `fornelo.nl` geeft alleen informatie over Fornelo. Ze houdt geen bezoekersstatistieken bij, heeft geen
 formulieren, zet geen cookies en laadt niets van andere partijen: de lettertypen, afbeeldingen en video's komen van
-de website zelf. De website draait bij GitHub (GitHub Pages). Zoals bij elke website ziet de server je IP-adres en je
-browser wanneer je een pagina opvraagt; GitHub legt het IP-adres vast voor de beveiliging van zijn dienst.
- Wat de website in je browser bewaart, staat in §5.
+de website zelf. De website draait bij dezelfde hostingpartij als de app, in Nederland. Zoals bij elke website ziet
+de server je IP-adres en je browser wanneer je een pagina opvraagt; die bewaren we niet. Het log van de website
+bevat alleen het tijdstip, de pagina en of het lukte. Wat de website in je
+browser bewaart, staat in §5.
 
 ## 2. Welke gegevens we verwerken, waarvoor en op welke grond
 
@@ -69,9 +70,8 @@ Leden van hetzelfde receptenboek zien elkaars naam, e-mailadres en profielfoto.
 | Je boodschappenlijst, je vaste voorraad, je recente zoekopdrachten en je laatst bekeken recepten | De boodschappenlijst, "wat heb ik in huis?" en zoeken | Uitvoering van de overeenkomst |
 | Het aantal scans dat je receptenboek deze maand gebruikte en wie een scan startte | De scanlimiet van je abonnement bijhouden | Uitvoering van de overeenkomst |
 
-Foto's worden op je toestel verkleind voordat ze worden verstuurd, en daarbij verdwijnt de informatie die je camera
-erin zet, zoals de plek waar de foto is genomen. Een foto die al klein is (tot 2 MB), gaat ongewijzigd naar ons, met
-die informatie erin.
+Elke foto wordt op je toestel opnieuw opgeslagen voordat hij wordt verstuurd. Daarbij verdwijnt de informatie die je
+camera erin zet, zoals de plek waar en het moment waarop de foto is genomen, en het toestel waarmee.
 
 ### 2.3 Het AI-model dat je foto's leest
 
@@ -81,8 +81,9 @@ Een klein deel van het werk (de keuken en de tags voorstellen) krijgt alleen de 
 ingrediënten.
 
 - Het model krijgt geen naam, e-mailadres of ander gegeven over jou, alleen de foto en de tekst.
-- Scaleway bewaart de foto's en teksten niet na het antwoord en gebruikt ze niet om modellen te trainen.
-
+- Scaleway bewaart de foto's en teksten niet na het antwoord en gebruikt ze niet om modellen te trainen. Eén
+  uitzondering: gaat een verzoek mis of ziet Scaleway misbruik, dan mag het dat ene verzoek hoogstens twee weken
+  bewaren om het te onderzoeken.
 - Het model doet een voorstel. Jij controleert het en slaat het op; er wordt niets over jou besloten.
 
 De andere namen waaronder een ingrediënt bekend is ("ajuin" voor "ui") zoeken we op bij Wikidata. Daarbij gaat alleen
@@ -107,8 +108,7 @@ meer van jou. Je kunt Fornelo volledig gebruiken zonder deze toestemming.
 
 Een recept deel je met een link. **Iedereen die de link heeft, ziet het recept zonder in te loggen**: de tekst, de
 tags, de foto's van het gerecht en de naam van je receptenboek. De foto's van de gescande pagina's en de uitgelezen
-ruwe tekst worden nooit gedeeld. Een link werkt tot de datum die je kiest of tot je hem intrekt, en hoe dan ook niet
-langer dan 30 dagen.
+ruwe tekst worden nooit gedeeld. Een link werkt 30 dagen, of korter als je hem eerder intrekt.
 
 Wie een gedeeld recept bewaart, krijgt een eigen kopie. Die blijft bestaan als jij de link intrekt of je account
 verwijdert.
@@ -132,9 +132,11 @@ apps koop je bij Apple of Google, die dan de verkoper zijn en je gegevens onder 
 | Inlogpogingen: het ingetypte e-mailadres, het tijdstip, het IP-adres, de browser of het toestel, en of het lukte | Misbruik opmerken en tegenhouden (na vijf verkeerde wachtwoorden pauzeren we het inloggen voor dat adres), en jou laten zien wie er op je account probeerde in te loggen | Gerechtvaardigd belang (beveiliging) |
 | Apparaten waarop je bent ingelogd: omschrijving van het toestel, browser, IP-adres, laatst gebruikt | Je een lijst van je apparaten tonen waarmee je een apparaat kunt uitloggen | Gerechtvaardigd belang (beveiliging) |
 | Technische logs van onze servers: tijdstip, wat er gebeurde, het interne nummer van je account en gebruiker | Storingen vinden en oplossen | Gerechtvaardigd belang (een werkende dienst) |
-| Wijzigingen die een beheerder van Flink Software aan een account aanbrengt | Verantwoording | Gerechtvaardigd belang |
+| Het toegangslog: je IP-adres, je browser of toestel, welke pagina of functie je opvroeg en wanneer | Storingen en misbruik vinden | Gerechtvaardigd belang (een werkende, veilige dienst) |
+| Wat een beheerder van Flink Software aan een account wijzigt of ervan inziet; en, als we een account bij misbruik of een overname blokkeren, sinds wanneer en waarom | Verantwoording, en je account beschermen | Gerechtvaardigd belang |
 
-We schrijven geen e-mailadressen, namen of recepten in de logs. Een foutmelding van een leverancier (bijvoorbeeld
+We schrijven geen e-mailadressen, namen of recepten in de logs, en een link met een geheime code erin (een deellink,
+een link uit een mail) komt zonder die code in het toegangslog. Een foutmelding van een leverancier (bijvoorbeeld
 als een mail niet kan worden afgeleverd) kan bij uitzondering een e-mailadres bevatten.
 
 ### 2.8 Meldingen en mails
@@ -146,11 +148,14 @@ als een mail niet kan worden afgeleverd) kan bij uitzondering een e-mailadres be
 | Je e-mailadres en naam | Mails die bij de dienst horen: je adres bevestigen, wachtwoord kiezen, uitnodigingen, je abonnement, het verwijderen van je account | Uitvoering van de overeenkomst |
 
 We sturen geen reclame en geen nieuwsbrief. Een pushmelding bevat de titel van een recept of de naam van een
-receptenboek, en loopt via Google (Firebase Cloud Messaging).
+receptenboek, en loopt via Google (Firebase Cloud Messaging). Kan je toestel een melding nog niet ontvangen, dan
+bewaart Google haar tot het wel kan, hoogstens 28 dagen. Een mail die we je sturen, blijft 28 dagen bij onze
+mailverzender staan.
 
 ### 2.9 Als je contact met ons opneemt
 
-Als je ons mailt of belt, bewaren we je bericht en je contactgegevens om je te antwoorden.
+Als je ons mailt of belt, bewaren we je bericht en je contactgegevens om je te antwoorden, tot 2 jaar nadat je vraag
+is afgehandeld.
 Grondslag: gerechtvaardigd belang (je vraag beantwoorden).
 
 ### 2.10 Wat we niet doen
@@ -166,30 +171,31 @@ hebben we een verwerkersovereenkomst: ze mogen je gegevens alleen voor ons en vo
 
 | Bedrijf | Wat het voor ons doet | Welke gegevens | Waar |
 |---|---|---|---|
-| TransIP B.V. (Nederland) | Hosting: servers, database, opslag van foto's, back-ups | Alles | Nederland |
-| Scaleway SAS (Frankrijk) | Het AI-model dat scans uitleest | Foto's van gescande pagina's, uitgelezen tekst | Frankrijk |
-| Lettermint | Mails versturen | E-mailadres, naam, de inhoud van de mail | EU |
-| Google (Firebase Cloud Messaging) | Pushmeldingen afleveren | Installatiekenmerk, titel en tekst van de melding | EU en Verenigde Staten |
-| Grafana Labs | Bewaren van technische logs en meetgegevens | Logs met interne nummers van account en gebruiker | Duitsland (Frankfurt) |
-| Mollie B.V. (Nederland) | Betalingen op de website | Wat je bij het betalen invult, het bedrag, een kenmerk van je receptenboek | Nederland/EU |
-| GitHub | Hosting van de website `fornelo.nl` (niet van de app) | IP-adres en browser van wie de website bezoekt | Verenigde Staten |
-
-Mollie verwerkt je betaalgegevens deels ook als zelfstandig verantwoordelijke, onder zijn eigen privacybeleid.
+| TransIP B.V. (Nederland) | Hosting: servers, database, opslag van foto's, back-ups, en de website `fornelo.nl` | Alles | Nederland |
+| Moneybird B.V. (Nederland) | Onze boekhouding | Betalingen en terugbetalingen van abonnementen | Duitsland |
+| Scaleway S.A.S. (Frankrijk) | Het AI-model dat scans uitleest | Foto's van gescande pagina's, uitgelezen tekst | Frankrijk (Parijs) |
+| Lettermint B.V. (Nederland) | Mails versturen | E-mailadres, naam, de inhoud van de mail | Nederland en Duitsland |
+| Google (Firebase Cloud Messaging) | Pushmeldingen afleveren | Installatiekenmerk, titel en tekst van de melding | Wereldwijd, ook in de Verenigde Staten |
+| Grafana Labs Inc. (Verenigde Staten) | Bewaren van technische logs en meetgegevens | Logs met interne nummers van account en gebruiker; het toegangslog met IP-adressen | Duitsland; verwerking vanuit de Verenigde Staten is mogelijk |
+| Microsoft Ireland Operations Ltd. (Ierland) | De mailbox van support@fornelo.nl | Wat je ons mailt, met je e-mailadres | EU |
 
 Daarnaast ontvangen deze partijen gegevens als zelfstandig verantwoordelijke, alleen als jij ze gebruikt:
 
 - **Google, Microsoft of Apple**, als je daarmee inlogt. Zij weten dan dat je bij Fornelo inlogt.
 - **Apple (App Store) of Google (Google Play)**, als je in de app een abonnement koopt.
+- **Mollie B.V.** (Nederland), als je op de website betaalt. Mollie ontvangt wat je bij het betalen invult, het
+  bedrag en een kenmerk van je receptenboek, en verwerkt dat onder zijn eigen privacybeleid.
 
 We geven gegevens aan de overheid of een toezichthouder als de wet ons daartoe verplicht.
 
 ### Doorgifte buiten de Europese Economische Ruimte
 
 Je recepten, foto's en accountgegevens blijven in de EU. Drie leveranciers zijn Amerikaans of hebben een Amerikaans
-moederbedrijf: Google (pushmeldingen), Grafana Labs (logs) en GitHub (de website `fornelo.nl`). Voor zover gegevens
-daardoor in de Verenigde Staten terechtkomen,
-gebeurt dat op grond van het EU-VS Data Privacy Framework of de standaardcontractbepalingen van de Europese
-Commissie.
+moederbedrijf: Google (pushmeldingen), Grafana Labs (logs) en Microsoft (de mailbox van support). Google kan het
+installatiekenmerk en een melding die nog onderweg is overal ter wereld verwerken. De logs staan in Duitsland, maar
+Grafana Labs kan ze ook vanuit de Verenigde Staten verwerken. De mailbox staat in de EU. Voor zover gegevens
+daardoor in de Verenigde Staten terechtkomen, gebeurt dat op grond van het EU-VS Data Privacy Framework of de
+standaardcontractbepalingen van de Europese Commissie.
 
 ## 4. Hoe lang we je gegevens bewaren
 
@@ -204,14 +210,20 @@ Commissie.
 | Apparaten waarop je bent uitgelogd (met IP-adres) | 30 dagen |
 | "Ingelogd blijven" in je browser | 30 dagen na het laatste gebruik |
 | Meldingen in de app | 90 dagen |
+| Een mail die we je stuurden, bij onze mailverzender | 28 dagen |
+| Een pushmelding die je toestel nog niet kon ontvangen, bij Google | Hoogstens 28 dagen |
+| Een scan die bij het AI-model misging, bij Scaleway | Hoogstens 2 weken; anders niets |
 | Het installatiekenmerk voor pushmeldingen | Tot je uitlogt, of 30 dagen nadat de app het voor het laatst vernieuwde |
 | Deellinks | Tot ze verlopen of je ze intrekt, uiterlijk 30 dagen |
 | Een download van je receptenboek | 6 uur |
 | Mislukte interne berichten die we bewaren om storingen te onderzoeken | 30 dagen |
-| Technische logs | nog niet vastgesteld |
+| Technische logs en het toegangslog | 14 dagen |
+| Berichten aan support | 2 jaar nadat je vraag is afgehandeld |
+| Een uitnodiging die is verlopen, aangenomen of ingetrokken | 30 dagen daarna |
 | Back-ups | 14 dagen |
-| Gegevens over abonnementen en betalingen | 7 jaar na het einde van het boekjaar (fiscale bewaarplicht), ook nadat je je account hebt verwijderd |
-| Dat een account is verwijderd, en wanneer | nog niet vastgesteld |
+| Gegevens over abonnementen en betalingen | 7 jaar na het einde van het jaar waarin het abonnement eindigde (fiscale bewaarplicht), ook nadat je je account hebt verwijderd |
+| Dat een account is verwijderd, en wanneer | 2 jaar |
+| Wat een beheerder van Flink Software aan een account wijzigde | 2 jaar |
 
 ### Als je je account verwijdert
 
@@ -221,7 +233,8 @@ zoekgegevens, en de andere leden verliezen hun toegang (zij krijgen daar bericht
 blijft het receptenboek van de eigenaar bestaan, met de recepten die jij eraan hebt toegevoegd; je instellingen in
 dat boek verdwijnen.
 
-Wat blijft: de administratie van betaalde abonnementen (zonder je naam en e-mailadres), en tot de
+Wat blijft: de administratie van betaalde abonnementen (zonder je naam en e-mailadres, met het kenmerk van de betaling
+bij de betaaldienst of de store), en tot de
 termijnen hierboven verstrijken wat nog in back-ups en oude versies van foto's staat.
 
 Als je inlogde met Apple, trekken we de koppeling bij Apple in.
@@ -251,8 +264,8 @@ en daarom vragen we geen toestemming met een cookiebanner.
 
 **In de apps** staat een kopie van je receptenboek, zodat je recepten ook zonder internet kunt lezen, plus je
 instellingen, je meldingen, de wachtrij van scans en je inlog (in de beveiligde opslag van je toestel). Als je
-uitlogt, wordt dat van je toestel gewist. Op een iPhone kan de kopie van je receptenboek meegaan in je eigen
-iCloud-back-up.
+uitlogt, wordt dat van je toestel gewist. Die kopie zit niet in de back-up van je toestel bij Apple (iCloud) of
+Google: zet je een back-up terug, dan log je opnieuw in en wordt je receptenboek opnieuw opgehaald.
 
 ## 6. Hoe we je gegevens beveiligen
 

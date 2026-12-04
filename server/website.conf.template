@@ -1,0 +1,72 @@
+# The website, as the image serves it on port 8080 behind whoever terminates TLS. ${WEBSITE_…} is filled in from the
+# container's environment at start (Dockerfile); every other $name is nginx's own.
+
+# A host that is not the real site (a test server) keeps the whole site out of search engines, whatever a page says
+# itself: WEBSITE_NOINDEX=true. robots.txt goes on allowing everything — a crawler that may not fetch a page never
+# sees this header on it.
+map "${WEBSITE_NOINDEX}" $robots_tag {
+    default  "";
+    true     "noindex, nofollow";
+}
+
+# How long a browser may use its copy without asking. A year only for a file whose name changes with its content
+# (a hash of eight or more hex digits before the extension); no file is named that way yet, so nothing gets it
+# until one is. The fonts, images and videos keep their names and change seldom: a day. Everything else — the
+# pages, app.js, the manifest — is asked for again every time, and answered 304 when it has not changed.
+map $uri $cache_control {
+    "~\.[0-9a-f]{8,}\.[a-z0-9]+$"  "public, max-age=31536000, immutable";
+    "~^/(fonts|images|video)/"     "public, max-age=86400";
+    default                        "no-cache";
+}
+
+# The access log says what was asked and how it went, and nothing about who asked: no address, no browser, no
+# referrer, no forwarded header, and a query string only as ?***. Only what is named here is written, so a visit
+# leaves no personal data behind; scripts/test-image.sh reads the log to check it. The path is the one in the
+# request ($uri would say /404.html for every page that is not there).
+map $request_uri $log_path {
+    "~^(?<asked>[^?]*)"  $asked;
+}
+map $request_uri $log_query {
+    default  "";
+    "~\?"    "?***";
+}
+log_format website escape=json '{"@timestamp":"$time_iso8601","log.level":"info","method":"$request_method","path":"$log_path$log_query","status":$status,"bytes":$body_bytes_sent,"duration":$request_time}';
+
+server {
+    listen 8080;
+    listen [::]:8080;
+    server_name _;
+    server_tokens off;
+    root /srv/website;
+
+    access_log /var/log/nginx/access.log website;
+
+    # /privacy becomes /privacy/ on the host the visitor asked: nginx knows neither that name nor the https in front.
+    absolute_redirect off;
+
+    # The ones the app's gateway sets (deployments/helm/fornelo/templates/gateway.yaml in the Fornelo repository).
+    add_header X-Frame-Options           SAMEORIGIN always;
+    add_header X-Content-Type-Options    nosniff always;
+    add_header Referrer-Policy           strict-origin-when-cross-origin always;
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    # The privacy statement says the site loads nothing from anyone else; this makes the browser refuse it. The
+    # inline parts are the stylesheet, the dark mode check in the head and the structured data.
+    add_header Content-Security-Policy   "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'" always;
+    add_header X-Robots-Tag              $robots_tag always;
+    add_header Cache-Control             $cache_control always;
+
+    gzip on;
+    # Also for a request that came through a proxy, which is every request here
+    gzip_proxied any;
+    gzip_vary on;
+    gzip_min_length 1024;
+    gzip_types text/css text/plain text/xml application/javascript application/json application/manifest+json application/xml image/svg+xml;
+
+    error_page 404 /404.html;
+
+    location = /healthz {
+        access_log off;
+        default_type text/plain;
+        return 200 "ok\n";
+    }
+}
