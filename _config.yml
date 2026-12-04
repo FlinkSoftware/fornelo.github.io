@@ -18,9 +18,10 @@ company:
   city: "Nijmegen"
   kvk: "94025711"
   vat_id: "NL866609209B01"
-# The legal pages (/privacy/, /voorwaarden/, /herroepingsformulier/) say they are a draft and stay out of search
-# engines while this is true. Set it to false once a lawyer has approved the text
-legal_draft: true
+# While this is true the legal pages (/privacy/, /voorwaarden/, /herroepingsformulier/) say they are a draft and
+# stay out of search engines. Off since 4 December 2026: the texts are final as far as we can make them ourselves,
+# without a lawyer (the drafts in the app's repository say what we were unsure of)
+legal_draft: false
 # The web app: sign-up, sign-in and pricing live there
 app_url: "https://fornelo.app"
 baseurl: ""

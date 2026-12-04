@@ -6,6 +6,8 @@ description: "De afspraken tussen jou en Fornelo: je account, abonnementen, beta
 permalink: /voorwaarden/
 ---
 {% comment %}Written by scripts/legal-pages.mjs from algemene-voorwaarden.md: change the draft and run the script again{% endcomment %}
+Versie van 4 december 2026
+
 Dit zijn de afspraken tussen jou en ons als je Fornelo gebruikt. We hebben ze zo kort en gewoon mogelijk
 opgeschreven. Het belangrijkste staat hieronder; de rest lees je in de artikelen.
 
@@ -77,7 +79,6 @@ Een paar woorden die we steeds gebruiken:
    | Leden in één receptenboek (de eigenaar meegeteld) | 1 | 1 | tot 6 |
    | Per maand | — | € 2,99 | € 4,99 |
    | Per jaar | — | € 24,99 | € 39,99 |
-   | Eenmalig, zonder verlenging ("lifetime") | — | € 59,99 | € 99,99 |
 
 2. Het abonnement hoort bij een receptenboek en wordt afgesloten door de eigenaar.
 3. Scans gelden per kalendermaand. Wat je niet gebruikt, gaat niet mee naar de volgende maand. Een recept zelf
@@ -100,19 +101,18 @@ Een paar woorden die we steeds gebruiken:
    betaling in orde maken. Daarna gaat je receptenboek terug naar Gratis. Je recepten blijven staan.
 5. **Prijswijzigingen.** De prijs van een lopende periode verandert niet. Willen we de prijs voor een volgende
    periode verhogen, dan laten we je dat minstens een maand van tevoren weten. Je kunt dan opzeggen voordat de nieuwe
-   prijs ingaat. Een prijs die je eenmalig betaalde (lifetime) verandert nooit achteraf.
+   prijs ingaat.
 
 ## 7. Gratis proefperiode
 
 1. Ben je nieuw bij Fornelo, dan begint je eerste abonnement per maand of jaar met een gratis proefperiode van
-   14 dagen. Je krijgt één proefperiode per persoon, of je nu op de website of in een app-store begint. Een
-   eenmalige aankoop (lifetime) heeft geen proefperiode.
+   14 dagen. Je krijgt één proefperiode per persoon, of je nu op de website of in een app-store begint.
 2. Je geeft bij het begin je betaalgegevens op. Er wordt dan nog niets afgeschreven.
 3. Zeg je vóór het einde van de proefperiode op, dan betaal je niets en stopt je abonnement meteen aan het einde van
    de proefperiode.
 4. Zeg je niet op, dan schrijven we aan het einde van de proefperiode het bedrag voor de eerste periode af. Dat
    bedrag en die datum zie je voordat je begint.
-5. Je bedenktijd van 14 dagen (artikel 10) valt samen met de proefperiode. Na de eerste afschrijving begint geen
+5. Je bedenktijd van 14 dagen (artikel 9) valt samen met de proefperiode. Na de eerste afschrijving begint geen
    nieuwe bedenktijd.
 
 ## 8. Looptijd, verlengen, opzeggen en overstappen
@@ -132,21 +132,7 @@ Een paar woorden die we steeds gebruiken:
    receptenboek en vervallen openstaande uitnodigingen. Zij krijgen daar bericht van. De recepten blijven in het
    receptenboek van de eigenaar.
 
-## 9. Eenmalige aankoop ("lifetime")
-
-1. Met een eenmalige aankoop betaal je één keer en houdt je receptenboek het gekozen abonnement **zolang wij Fornelo
-   aanbieden**. Er wordt niets verlengd en nooit meer iets afgeschreven.
-2. **Wij garanderen minstens 3 jaar**, gerekend vanaf de dag waarop je aankoop ingaat. Dat is de dag van betalen,
-   of, als je al een abonnement had, de dag waarop de periode afloopt waarvoor je daarvoor had betaald. Stoppen we
-   binnen die 3 jaar met Fornelo, dan krijg je een evenredig deel van je aankoopbedrag terug: het bedrag, gedeeld
-   door 36, maal het aantal volle maanden dat er van de 3 jaar nog over was.
-3. De aankoop geldt voor het abonnement zoals het is beschreven op het moment van kopen (artikel 5). Nieuwe functies
-   die we later tegen betaling aanbieden, horen er niet vanzelf bij.
-4. De aankoop hoort bij jouw receptenboek en is niet over te dragen aan iemand anders.
-5. Van een eenmalige aankoop stap je alleen over naar een hogere eenmalige aankoop. Je betaalt dan het verschil
-   zoals in artikel 8.4.
-
-## 10. Bedenktijd (herroepingsrecht)
+## 9. Bedenktijd (herroepingsrecht)
 
 1. Je mag een aankoop op de website **binnen 14 dagen na de betaling** zonder reden ongedaan maken.
 2. **Zo doe je dat.** In de web-app onder Instellingen › Abonnement staat tijdens de bedenktijd de knop "Hier
@@ -163,13 +149,8 @@ Een paar woorden die we steeds gebruiken:
    verlengt niet meer.
 5. **Proefperiode.** Begon je abonnement met een gratis proefperiode, dan valt de bedenktijd daarmee samen
    (artikel 7.5).
-6. **Eenmalige aankoop die meteen ingaat.** Wil je dat een eenmalige aankoop meteen ingaat, dan vragen we je bij het
-   betalen uitdrukkelijk om daarmee in te stemmen en te bevestigen dat je daarmee je herroepingsrecht verliest. Geef
-   je die toestemming, dan kun je de aankoop niet herroepen.
-7. **Eenmalige aankoop die later ingaat.** Koop je een eenmalige aankoop die pas ingaat als je lopende periode
-   afloopt, dan kun je haar binnen 14 dagen na de betaling herroepen, zoals elke andere aankoop.
 
-## 11. Kopen in de apps
+## 10. Kopen in de apps
 
 1. In de Android- en iOS-app koop je een abonnement via Google Play of de App Store. **Dan is Google of Apple de
    verkoper**, niet wij: zij ontvangen je betaling, en voor de betaling, het opzeggen, de bedenktijd en een
@@ -177,11 +158,11 @@ Een paar woorden die we steeds gebruiken:
 2. Een abonnement uit een store zeg je op in die store. Wij kunnen dat niet voor je doen, ook niet als je je account
    bij ons verwijdert: zeg dan eerst in de store op, anders blijf je betalen.
 3. Een terugbetaling vraag je aan bij de store. Betaalt de store terug, dan vervalt het abonnement bij ons.
-4. De artikelen 6, 8.1 tot en met 8.5 en 10 gelden niet voor aankopen in een store; de rest van deze voorwaarden
-   wel, ook artikel 9.
+4. De artikelen 6, 8.1 tot en met 8.5 en 9 gelden niet voor aankopen in een store; de rest van deze voorwaarden
+   wel.
 5. Heeft je receptenboek een abonnement uit een store, dan wijzig je het in die store en niet op de website.
 
-## 12. Samen één receptenboek
+## 11. Samen één receptenboek
 
 1. Met Familie nodigt de eigenaar per e-mail leden uit, tot zes personen in totaal. Leden zien en bewerken alle
    recepten, collecties en de boodschappenlijst van het receptenboek.
@@ -192,7 +173,7 @@ Een paar woorden die we steeds gebruiken:
 4. Verwijdert de eigenaar zijn account, dan verdwijnt het receptenboek voor alle leden. Zij krijgen daar bericht
    van.
 
-## 13. Jouw recepten en wat je ermee mag
+## 12. Jouw recepten en wat je ermee mag
 
 1. **Wat je in Fornelo zet, blijft van jou.** Je geeft ons alleen het recht om het te bewaren, te verwerken en te
    tonen voor zover dat nodig is om Fornelo voor jou en de leden van je receptenboek te laten werken. Voor iets
@@ -209,7 +190,7 @@ Een paar woorden die we steeds gebruiken:
 5. Fornelo zelf (de software, de vormgeving, de naam en het logo) is van ons. Je krijgt het recht om Fornelo te
    gebruiken zolang je account bestaat, niet om het te kopiëren, door te verkopen of na te bouwen.
 
-## 14. Wat niet mag
+## 13. Wat niet mag
 
 Je gebruikt Fornelo niet:
 
@@ -220,54 +201,52 @@ Je gebruikt Fornelo niet:
    scans;
 5. op een manier die Fornelo voor anderen verstoort of de beveiliging probeert te omzeilen.
 
-## 15. Melden van inhoud, en wat wij dan doen
+## 14. Melden van inhoud, en wat wij dan doen
 
 1. Zie je in een gedeeld recept iets dat volgens jou onwettig is of inbreuk maakt op je rechten, mail dan naar
    support@fornelo.nl met de link, wat er volgens jou mis is en hoe we je kunnen bereiken. Dit adres is ook ons
    contactpunt voor autoriteiten. Je kunt ons in het Nederlands en het Engels schrijven.
 2. We beoordelen elke melding zorgvuldig en zo snel als redelijk is, en laten de melder weten wat we hebben besloten.
 3. Als inhoud of gebruik in strijd is met de wet of met deze voorwaarden, kunnen we een deellink intrekken, inhoud
-   verwijderen of, bij ernstige of herhaalde overtreding, een account blokkeren of beëindigen (artikel 18).
+   verwijderen of, bij ernstige of herhaalde overtreding, een account blokkeren of beëindigen (artikel 17).
 4. We laten de betrokken gebruiker weten wat we hebben gedaan en waarom, en hoe hij daartegen bezwaar kan maken: per
    e-mail aan support@fornelo.nl. Een bezwaar beoordeelt een mens.
 5. We lezen niet mee in je receptenboek en controleren inhoud niet vooraf. We kijken alleen na een melding, of als
    dat nodig is om een storing of misbruik te onderzoeken.
 
-## 16. Als wij Fornelo veranderen
+## 15. Als wij Fornelo veranderen
 
 1. Fornelo blijft in ontwikkeling. We mogen functies toevoegen, aanpassen of weghalen als daar een goede reden voor
    is, zoals verbetering van de dienst, veiligheid, een wijziging bij een leverancier of een wettelijke eis.
 2. Een verandering kost je niets extra.
 3. Is een verandering voor jou meer dan een klein beetje nadelig, dan laten we je dat minstens 30 dagen van tevoren
    weten, per e-mail of in de app. Je mag je abonnement dan kosteloos beëindigen tot 30 dagen nadat de verandering
-   is ingegaan, en je krijgt terug wat je voor de periode daarna al had betaald. Voor een eenmalige aankoop geldt
-   dan artikel 9.2.
+   is ingegaan, en je krijgt terug wat je voor de periode daarna al had betaald.
 
-## 17. Een klacht
+## 16. Een klacht
 
 1. Werkt er iets niet, of ben je ergens niet tevreden over? Mail naar support@fornelo.nl. Je krijgt binnen
    14 dagen een inhoudelijk antwoord.
 2. Werkt Fornelo niet zoals je mocht verwachten, dan lossen we dat kosteloos en binnen een redelijke tijd op. Lukt
    dat niet, dan heb je recht op een lagere prijs of mag je de overeenkomst beëindigen en krijg je terug wat je te
    veel hebt betaald.
-3. Komen we er samen niet uit, dan kun je naar de rechter (artikel 20).
+3. Komen we er samen niet uit, dan kun je naar de rechter (artikel 19).
 
-## 18. Stoppen
+## 17. Stoppen
 
 1. **Jij.** Je kunt je account op elk moment verwijderen onder Instellingen › Privacy. Ben je eigenaar van een
    receptenboek, dan verdwijnt dat boek met alle recepten, en eindigt het abonnement meteen. Wat je voor de rest van
    een vanzelf verlengd jaar had betaald, krijg je terug zoals bij opzeggen (artikel 8.2); loopt je bedenktijd nog,
-   herroep dan eerst je aankoop (artikel 10). Een abonnement uit een store zeg je eerst in de store op
-   (artikel 11.2). Download je recepten vooraf als je ze wilt houden: verwijderen is definitief.
+   herroep dan eerst je aankoop (artikel 9). Een abonnement uit een store zeg je eerst in de store op
+   (artikel 10.2). Download je recepten vooraf als je ze wilt houden: verwijderen is definitief.
 2. **Wij, bij misbruik.** Houd je je ernstig of herhaaldelijk niet aan deze voorwaarden, dan mogen we je account
    blokkeren of beëindigen. We waarschuwen eerst en geven je de kans het te herstellen, tenzij dat door de ernst niet
    van ons kan worden gevraagd. Je krijgt de gelegenheid je recepten te downloaden, tenzij de wet dat verbiedt.
 
 3. **Wij, als we met Fornelo stoppen.** Dan laten we je dat minstens 3 maanden van tevoren weten, zodat je je
-   recepten kunt downloaden. Wat je voor de periode na de einddatum al had betaald, krijg je terug;
-   voor een eenmalige aankoop geldt artikel 9.2.
+   recepten kunt downloaden. Wat je voor de periode na de einddatum al had betaald, krijg je terug.
 
-## 19. Aansprakelijkheid
+## 18. Aansprakelijkheid
 
 1. We zijn aansprakelijk voor schade die het gevolg is van een tekortkoming die ons is toe te rekenen, zoals de wet
    dat regelt.
@@ -281,18 +260,18 @@ Je gebruikt Fornelo niet:
    halen. Een verwijderd recept staat 30 dagen in de prullenbak. Wil je zekerheid, download dan af en toe je
    receptenboek.
 
-## 20. Recht en rechter
+## 19. Recht en rechter
 
 1. Op deze voorwaarden is Nederlands recht van toepassing. Woon je in België, dan houd je daarnaast de bescherming
    van de Belgische regels waarvan niet bij overeenkomst kan worden afgeweken.
 2. Een geschil leg je voor aan de rechter die volgens de wet bevoegd is: je kunt altijd terecht bij de rechter van je
    eigen woonplaats.
 
-## 21. Als deze voorwaarden veranderen
+## 20. Als deze voorwaarden veranderen
 
 1. We mogen deze voorwaarden aanpassen, bijvoorbeeld als Fornelo verandert of de wet dat vraagt.
 2. Een wijziging die voor jou iets uitmaakt, kondigen we minstens 30 dagen van tevoren aan, per e-mail of in de app.
    Ben je het er niet mee eens, dan kun je tot de ingangsdatum kosteloos opzeggen; je krijgt dan terug wat je voor
-   de periode daarna al had betaald, en voor een eenmalige aankoop geldt artikel 9.2.
+   de periode daarna al had betaald.
 3. Blijkt een bepaling niet geldig, dan blijft de rest van de voorwaarden gelden.
 4. Eerdere versies van deze voorwaarden kun je bij ons opvragen.

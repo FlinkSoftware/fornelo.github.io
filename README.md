@@ -67,7 +67,9 @@ node scripts/legal-pages.mjs "../Fornelo/5. legal"
 ```
 
 The pages use the `legal` layout and `resources/css/legal.css`. While `legal_draft` in `_config.yml` is true they
-say they are a draft and carry `noindex`; they are not in the sitemap until they are final and exist in English.
+say they are a draft and carry `noindex`; it is off since 4 December 2026, when the texts were declared final without
+a lawyer (best effort; the drafts keep the notes on what we were unsure of). They are not in the sitemap until they
+exist in English too, since its entries pair a Dutch and an English page.
 The web app, the mobile apps and the mails link to these addresses, so a page that moves has to move there too.
 
 ## Where it runs
