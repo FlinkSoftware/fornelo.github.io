@@ -204,7 +204,7 @@ nl:
         price: "€ 2,99"
         price_number: "2.99"
         period: "/ maand"
-        alternatives: "Of € 24,99 per jaar, of € 59,99 eenmalig."
+        alternatives: "Of € 24,99 per jaar."
         highlighted: true
         bullets:
           - "Alles van Gratis"
@@ -217,7 +217,7 @@ nl:
         price: "€ 4,99"
         price_number: "4.99"
         period: "/ maand"
-        alternatives: "Of € 39,99 per jaar, of € 99,99 eenmalig."
+        alternatives: "Of € 39,99 per jaar."
         bullets:
           - "Alles van Premium"
           - "300 AI-scans per maand"
@@ -228,7 +228,6 @@ nl:
     notes:
       - "Nieuw bij Fornelo? Een abonnement per maand of per jaar begint met 14 dagen gratis; zeg je in die tijd op, dan betaal je niets."
       - "Je betaalt op de website, of in de app via de App Store of Google Play. Opzeggen kan altijd in je instellingen."
-      - "Eenmalig betaal je één keer en daarna nooit meer: je houdt je abonnement zolang Fornelo bestaat, minstens 3 jaar."
 
   faq:
     title_prefix: ""
@@ -260,7 +259,7 @@ nl:
         answer: "Je recepten en foto's zijn van jou. Ze staan in je eigen receptenboek en Fornelo gebruikt ze nergens anders voor. Wil je meehelpen het uitlezen te verbeteren, dan kun je dat aanzetten; dan gebruiken we de uitgelezen tekst en je correcties, zonder foto's en zonder gegevens over jou, en nooit van recepten die je als eigen of familierecept markeert. Je kunt je hele receptenboek downloaden als zip en je account zelf verwijderen."
         home: true
       - question: "Hoe betaal ik, en kan ik opzeggen?"
-        answer: "Op de website, of in de app via de App Store of Google Play. Een abonnement per maand of per jaar begint met 14 dagen gratis; zeg je in die tijd op, dan betaal je niets. Daarna kun je altijd opzeggen in je instellingen; je houdt het tot het einde van de betaalde periode. Eenmalig betaal je één keer, voor zolang Fornelo bestaat en minstens 3 jaar. Alle prijzen zijn inclusief btw."
+        answer: "Op de website, of in de app via de App Store of Google Play. Een abonnement per maand of per jaar begint met 14 dagen gratis; zeg je in die tijd op, dan betaal je niets. Daarna kun je altijd opzeggen in je instellingen. Per maand houd je je abonnement tot het einde van de maand waarvoor je hebt betaald. Per jaar loopt het eerste jaar uit; een jaar dat vanzelf is verlengd, kun je met een maand opzegtermijn stoppen en krijg je de rest terug. Alle prijzen zijn inclusief btw."
         home: true
       - question: "Kan ik een recept delen met iemand zonder Fornelo?"
         answer: "Ja. Maak een deellink bij het recept en stuur die door. Wie hem opent ziet het recept, netjes opgemaakt, zonder account. Je kunt de link altijd weer intrekken."
@@ -557,7 +556,7 @@ en:
         price: "€ 2.99"
         price_number: "2.99"
         period: "/ month"
-        alternatives: "Or € 24.99 a year, or € 59.99 one-time."
+        alternatives: "Or € 24.99 a year."
         highlighted: true
         bullets:
           - "Everything in Free"
@@ -570,7 +569,7 @@ en:
         price: "€ 4.99"
         price_number: "4.99"
         period: "/ month"
-        alternatives: "Or € 39.99 a year, or € 99.99 one-time."
+        alternatives: "Or € 39.99 a year."
         bullets:
           - "Everything in Premium"
           - "300 AI scans a month"
@@ -581,7 +580,6 @@ en:
     notes:
       - "New to Fornelo? A monthly or yearly subscription starts with 14 days for free; cancel in that time and you pay nothing."
       - "You pay on the website, or in the app through the App Store or Google Play. You can cancel at any time in your settings."
-      - "One-time means you pay once, and never again: you keep your plan for as long as Fornelo exists, at least 3 years."
 
   faq:
     title_prefix: ""
@@ -613,7 +611,7 @@ en:
         answer: "Your recipes and photos are yours. They live in your own recipe book and Fornelo uses them for nothing else. If you want to help improve the reading, you can switch that on; we then use the text that was read and your corrections, without photos and without data about you, and never from recipes you mark as your own or a family recipe. You can download your whole recipe book as a zip and delete your account yourself."
         home: true
       - question: "How do I pay, and can I cancel?"
-        answer: "On the website, or in the app through the App Store or Google Play. A monthly or yearly subscription starts with 14 days for free; cancel in that time and you pay nothing. After that you can cancel at any time in your settings; you keep it until the end of the paid period. One-time means you pay once, for as long as Fornelo exists and at least 3 years. All prices include VAT."
+        answer: "On the website, or in the app through the App Store or Google Play. A monthly or yearly subscription starts with 14 days for free; cancel in that time and you pay nothing. After that you can cancel at any time in your settings. Monthly, you keep your plan until the end of the month you paid for. Yearly, the first year runs its course; a year that renewed by itself can be stopped with one month's notice, and you get the rest back. All prices include VAT."
         home: true
       - question: "Can I share a recipe with someone without Fornelo?"
         answer: "Yes. Make a share link at the recipe and send it on. Whoever opens it sees the recipe, neatly laid out, without an account. You can withdraw the link at any time."

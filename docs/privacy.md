@@ -6,6 +6,8 @@ description: "Welke gegevens Fornelo van je verwerkt, waarom, hoe lang, met wie 
 permalink: /privacy/
 ---
 {% comment %}Written by scripts/legal-pages.mjs from privacyverklaring.md: change the draft and run the script again{% endcomment %}
+Laatst gewijzigd: 4 december 2026
+
 Fornelo is een receptenboek: je fotografeert recepten, Fornelo leest ze uit, en je bewaart, zoekt en deelt ze. In
 deze verklaring lees je welke gegevens we daarbij van je verwerken, waarom, hoe lang, en wat je er zelf over te zeggen
 hebt.

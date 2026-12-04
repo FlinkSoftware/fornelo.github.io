@@ -7,7 +7,7 @@ permalink: /herroepingsformulier/
 ---
 {% comment %}Written by scripts/legal-pages.mjs from herroepingsformulier.md: change the draft and run the script again{% endcomment %}
 Heb je in de web-app van Fornelo een abonnement gekocht, dan mag je die aankoop binnen 14 dagen na de betaling
-zonder reden ongedaan maken ("herroepen"). Je krijgt dan het hele bedrag terug; de regels staan in artikel 10 van
+zonder reden ongedaan maken ("herroepen"). Je krijgt dan het hele bedrag terug; de regels staan in artikel 9 van
 onze [algemene voorwaarden](https://fornelo.nl/voorwaarden/) en in de bevestigingsmail van je aankoop.
 
 ## De snelste manier
@@ -62,7 +62,5 @@ Handtekening (alleen als je dit formulier op papier instuurt): .................
   aan; dit formulier werkt daar niet voor.
 - **Gratis proefperiode.** Begon je abonnement met 14 dagen gratis, dan viel je bedenktijd samen met die
   proefperiode. Opzeggen tijdens de proefperiode kost niets en doe je ook onder Instellingen › Abonnement.
-- **Eenmalige aankoop die meteen is ingegaan.** Daarvoor heb je bij het betalen uitdrukkelijk afstand gedaan van je
-  herroepingsrecht; die aankoop kun je niet herroepen.
 - **Terugbetaling.** We betalen het volledige bedrag binnen 14 dagen na je herroeping terug, via het betaalmiddel
   waarmee je betaalde.
