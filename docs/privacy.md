@@ -39,10 +39,11 @@ iOS. Voor de andere activiteiten van Flink Software geldt de privacyverklaring o
 
 De website `fornelo.nl` geeft alleen informatie over Fornelo. Ze houdt geen bezoekersstatistieken bij, heeft geen
 formulieren, zet geen cookies en laadt niets van andere partijen: de lettertypen, afbeeldingen en video's komen van
-de website zelf. De website draait bij dezelfde hostingpartij als de app, in Nederland. Zoals bij elke website ziet
-de server je IP-adres en je browser wanneer je een pagina opvraagt; die bewaren we niet. Het log van de website
-bevat alleen het tijdstip, de pagina en of het lukte. Wat de website in je
-browser bewaart, staat in §5.
+de website zelf. De website wordt gehost door GitHub (GitHub Pages), een Amerikaans bedrijf. Zoals bij elke website
+ziet de server je IP-adres en je browser wanneer je een pagina opvraagt. GitHub kan dat vastleggen om zijn dienst
+veilig te houden en om aan wettelijke verplichtingen te voldoen; wij zien die gegevens niet en krijgen ze ook niet
+van GitHub. Wat dat betekent voor je gegevens buiten de EU, staat in §3. Wat de
+website in je browser bewaart, staat in §5.
 
 ## 2. Welke gegevens we verwerken, waarvoor en op welke grond
 
@@ -171,7 +172,8 @@ hebben we een verwerkersovereenkomst: ze mogen je gegevens alleen voor ons en vo
 
 | Bedrijf | Wat het voor ons doet | Welke gegevens | Waar |
 |---|---|---|---|
-| TransIP B.V. (Nederland) | Hosting: servers, database, opslag van foto's, back-ups, en de website `fornelo.nl` | Alles | Nederland |
+| TransIP B.V. (Nederland) | Hosting: servers, database, opslag van foto's, back-ups | Alles | Nederland |
+| GitHub, Inc. (Verenigde Staten) | Hosting van de website `fornelo.nl` (GitHub Pages) | Het IP-adres en de browser van wie een pagina van de website opvraagt, in GitHub's eigen log | Verenigde Staten |
 | Moneybird B.V. (Nederland) | Onze boekhouding | Betalingen en terugbetalingen van abonnementen | Duitsland |
 | Scaleway S.A.S. (Frankrijk) | Het AI-model dat scans uitleest | Foto's van gescande pagina's, uitgelezen tekst | Frankrijk (Parijs) |
 | Lettermint B.V. (Nederland) | Mails versturen | E-mailadres, naam, de inhoud van de mail | Nederland en Duitsland |
@@ -190,8 +192,10 @@ We geven gegevens aan de overheid of een toezichthouder als de wet ons daartoe v
 
 ### Doorgifte buiten de Europese Economische Ruimte
 
-Je recepten, foto's en accountgegevens blijven in de EU. Drie leveranciers zijn Amerikaans of hebben een Amerikaans
-moederbedrijf: Google (pushmeldingen), Grafana Labs (logs) en Microsoft (de mailbox van support). Google kan het
+Je recepten, foto's en accountgegevens blijven in de EU. Vier leveranciers zijn Amerikaans of hebben een Amerikaans
+moederbedrijf: GitHub (de website), Google (pushmeldingen), Grafana Labs (logs) en Microsoft (de mailbox van
+support). GitHub serveert de website `fornelo.nl` vanuit de Verenigde Staten en ziet daarbij het IP-adres en de
+browser van wie een pagina opvraagt; de web-app en de apps op `fornelo.app` staan daar los van. Google kan het
 installatiekenmerk en een melding die nog onderweg is overal ter wereld verwerken. De logs staan in Duitsland, maar
 Grafana Labs kan ze ook vanuit de Verenigde Staten verwerken. De mailbox staat in de EU. Voor zover gegevens
 daardoor in de Verenigde Staten terechtkomen, gebeurt dat op grond van het EU-VS Data Privacy Framework of de
@@ -218,6 +222,7 @@ standaardcontractbepalingen van de Europese Commissie.
 | Een download van je receptenboek | 6 uur |
 | Mislukte interne berichten die we bewaren om storingen te onderzoeken | 30 dagen |
 | Technische logs en het toegangslog | 14 dagen |
+| Wat GitHub vastlegt van een bezoek aan de website `fornelo.nl` | Bepaalt GitHub; wij hebben er geen toegang toe (zie §1) |
 | Berichten aan support | 2 jaar nadat je vraag is afgehandeld |
 | Een uitnodiging die is verlopen, aangenomen of ingetrokken | 30 dagen daarna |
 | Back-ups | 14 dagen |
