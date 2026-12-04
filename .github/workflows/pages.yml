@@ -1,0 +1,55 @@
+# Publishes the site on GitHub Pages (README.md, "Where it runs"): every push to main builds it with Jekyll, checks
+# that no page loads anything from another host (scripts/check-self-contained.rb) and deploys the result. The
+# custom domain, fornelo.nl, is set in the repository's Pages settings and in docs/CNAME.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time, and a running one finishes: cancelling it halfway could leave the site half-published
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build the site
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # Without a UTF-8 locale Ruby reads the texts as ASCII and the build stops at the first é
+      LANG: C.UTF-8
+      JEKYLL_ENV: production
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ruby/setup-ruby@v1
+        with:
+          # The same Ruby as the image's build (Dockerfile)
+          ruby-version: "3.3"
+          bundler-cache: true
+      - uses: actions/configure-pages@v5
+      - run: bundle exec jekyll build --destination _site
+      - run: ruby scripts/check-self-contained.rb _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy to Pages
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

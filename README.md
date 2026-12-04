@@ -3,7 +3,7 @@
 The Jekyll site that tells what Fornelo is: Dutch at `/`, English at `/en/`. The app itself lives at
 https://fornelo.app (sign-up, sign-in, pricing); `app_url` in `_config.yml` is where every button points. The legal
 pages are here, and the app links to them (Legal pages below). The site is served on https://fornelo.nl (`url` in
-`_config.yml`), from a server of our own beside the app and not from GitHub Pages (Where it runs below).
+`_config.yml`) by GitHub Pages, from `main` (Where it runs below).
 
 ## Local development
 
@@ -71,19 +71,27 @@ say they are a draft and carry `noindex`; they are not in the sitemap until they
 The web app, the mobile apps and the mails link to these addresses, so a page that moves has to move there too.
 
 ## Where it runs
-At TransIP in the Netherlands, on the server that runs the app: first the test server, later production. Not on
-GitHub Pages — GitHub is in the United States and would log the address of everyone who reads the privacy
-statement, and that statement says the site runs at the app's host, loads nothing from other parties and keeps no
-record of who visits. Nothing is deployed from this repository by itself: there is no Pages workflow and no
-`docs/CNAME` any more.
+On GitHub Pages. `.github/workflows/pages.yml` runs on every push to `main`: it builds the site with Jekyll from
+this repository's own `Gemfile` (not Pages' built-in Jekyll, so `_config.yml` and the plugins are ours), runs
+`scripts/check-self-contained.rb` on the result and deploys it. A change reaches https://fornelo.nl a minute or two
+after it lands on `main`; the workflow's run under Actions shows when.
 
-The server builds the site's image from a commit of this repository and serves it under a host of its own, behind
-the Caddy that already terminates TLS for the app. The steps — the DNS record, the commands on the server, going
-back to an earlier version — are in the app's repository: `deployments/compose/README.md`, "The website"
-(`build-website.sh [ref]`, then `update.sh`). A change here reaches the site when someone builds it there.
+The domain is set in two places that have to agree: `docs/CNAME` (`fornelo.nl`) and the repository's settings,
+Pages, "Custom domain". At TransIP, where the DNS of `fornelo.nl` is, the apex points at GitHub's Pages addresses
+(four `A` records, `185.199.108.153` to `185.199.111.153`, and four `AAAA` records, `2606:50c0:8000::153` to
+`2606:50c0:8003::153`) and `www` is a `CNAME` to `flinksoftware.github.io`; GitHub redirects `www` to the apex and
+issues the certificate itself once the records resolve. "Enforce HTTPS" in the same settings sends `http://` to
+`https://`.
+
+What Pages does not do: the headers, the caching rules and the visitor-less log below are the image's, and Pages
+serves the files without them. GitHub, in the United States, logs the address of everyone who opens a page, and the
+privacy statement (`docs/privacy.md`, written from the drafts in the app's repository) has to say where the site
+runs and who sees what.
 
 ### The image
-`Dockerfile` builds the site with Jekyll and puts the result in an unprivileged nginx on port 8080 (`server/`):
+A server of our own can serve the site too: the app's repository, `deployments/compose/README.md`, "The website",
+has the steps (`build-website.sh [ref]`, then `update.sh`). `Dockerfile` builds the site with Jekyll and puts the
+result in an unprivileged nginx on port 8080 (`server/`):
 
 ```bash
 docker build -t fornelo/website .
