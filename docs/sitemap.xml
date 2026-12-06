@@ -5,7 +5,7 @@ permalink: /sitemap.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-{% assign pairs = "/|/en/,/veelgestelde-vragen/|/en/faq/" | split: "," %}
+{% assign pairs = "/|/en/,/veelgestelde-vragen|/en/faq" | split: "," %}
 {% for pair in pairs %}{% assign urls = pair | split: "|" %}{% for url in urls %}
     <url>
         <loc>{{ url | absolute_url }}</loc>

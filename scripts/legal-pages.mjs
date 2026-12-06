@@ -16,21 +16,21 @@ const PAGES = [
   {
     source: 'privacyverklaring.md',
     page: 'privacy.md',
-    permalink: '/privacy/',
+    permalink: '/privacy',
     title: 'Privacyverklaring',
     description: 'Welke gegevens Fornelo van je verwerkt, waarom, hoe lang, met wie we ze delen en wat je er zelf over te zeggen hebt.',
   },
   {
     source: 'algemene-voorwaarden.md',
     page: 'voorwaarden.md',
-    permalink: '/voorwaarden/',
+    permalink: '/voorwaarden',
     title: 'Algemene voorwaarden',
     description: 'De afspraken tussen jou en Fornelo: je account, abonnementen, betalen, opzeggen, je bedenktijd en wat er met je recepten gebeurt.',
   },
   {
     source: 'herroepingsformulier.md',
     page: 'herroepingsformulier.md',
-    permalink: '/herroepingsformulier/',
+    permalink: '/herroepingsformulier',
     title: 'Modelformulier voor herroeping',
     description: 'Hoe je een aankoop bij Fornelo binnen 14 dagen ongedaan maakt, met het modelformulier voor herroeping.',
   },
@@ -39,6 +39,8 @@ const PAGES = [
 const MARKER = /[ \t]*\*\*\[(?:JURIST|CONTROLEREN|INVULLEN|BESLISSEN|zie open punt)[^\]]*\]\*\*/g;
 const OPEN_POINTS = /\n---\n+# Open punten[\s\S]*$/;
 const UNDECIDED = ' nog niet vastgesteld ';
+// The site's addresses have no slash at the end (since December 2026)
+const OWN_PAGE_WITH_SLASH = new RegExp(`(fornelo\\.nl(?:${PAGES.map((p) => p.permalink).join('|')}))/`, 'g');
 
 function fail(source, message) {
   throw new Error(`${source}: ${message}`);
@@ -71,6 +73,8 @@ function body(source, draft) {
   text = text.replace(/^(?:Laatst gewijzigd|Versie van):?\s*\*\*\[INVULLEN[^\]]*\]\*\*[ \t]*\n/gm, '');
   text = withoutMarkersInTables(text).replace(MARKER, '');
   text = text.replace(/[ \t]+$/gm, '').replace(/\n{3,}/g, '\n\n').trim();
+  // A link to one of these pages as the drafts may still write it, /privacy/, goes to the page's own address
+  text = text.replace(OWN_PAGE_WITH_SLASH, '$1');
   if (text.includes('**[')) fail(source, `a marker this script does not know: ${text.slice(text.indexOf('**['), text.indexOf('**[') + 60)}`);
   if (text.includes('{{') || text.includes('{%')) fail(source, 'the text holds Liquid tags, which Jekyll would run');
   return text;

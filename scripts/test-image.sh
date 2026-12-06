@@ -104,15 +104,22 @@ ask / --compressed
 expect_header content-encoding gzip "the home page, to a browser that takes gzip through a proxy"
 expect_header vary accept-encoding "the compressed home page"
 
-for page in /privacy/ /voorwaarden/ /herroepingsformulier/; do
+for page in /privacy /voorwaarden /herroepingsformulier /veelgestelde-vragen /en/faq; do
   ask "$page"
   expect_status 200 "$page"
+  expect_header content-type "text/html; charset=utf-8" "$page"
   expect_header cache-control no-cache "$page"
 done
 
-ask /privacy
-expect_status 301 "/privacy without its slash"
-expect_header location /privacy/ "/privacy without its slash"
+# The addresses as they were until December 2026, which the apps and the mails still link to
+ask "/privacy/?from=app"
+expect_status 301 "/privacy/ with its old slash"
+expect_header location "/privacy?from=app" "/privacy/ with its old slash"
+ask /en/faq/
+expect_status 301 "/en/faq/ with its old slash"
+expect_header location /en/faq "/en/faq/ with its old slash"
+ask /no-such-page/
+expect_status 404 "a page that is not there, with a slash"
 
 ask /fonts/karla.woff2
 expect_status 200 "a font"
@@ -167,7 +174,7 @@ sed 's/"@timestamp":"[^"]*",//' "$work/access" > "$work/access-without-time"
 if grep -Eq '([0-9]{1,3}\.){3}[0-9]{1,3}|[0-9a-f]*:[0-9a-f]*:[0-9a-f:]+' "$work/access-without-time"; then
   fail "the access log holds an address: $(grep -Em 1 '([0-9]{1,3}\.){3}[0-9]{1,3}|[0-9a-f]*:[0-9a-f]*:[0-9a-f:]+' "$work/access-without-time")"
 fi
-grep -q '"method":"GET","path":"/privacy/","status":200' "$work/access" || fail "the access log does not say /privacy/ was read"
+grep -q '"method":"GET","path":"/privacy","status":200' "$work/access" || fail "the access log does not say /privacy was read"
 grep -q '"path":"/no-such-page?\*\*\*","status":404' "$work/access" || fail "the access log does not say which page was not there, with its query string masked"
 grep -q '"method":"POST","path":"/","status":405' "$work/access" || fail "the access log does not have the refused POST"
 if grep -q '/healthz' "$work/access"; then
@@ -182,7 +189,7 @@ fi
 
 # --- A test host: the whole site out of search engines ------------------------------------------------------------
 start true
-for path in / /privacy/ /fonts/karla.woff2 /robots.txt /sitemap.xml /no-such-page; do
+for path in / /privacy /fonts/karla.woff2 /robots.txt /sitemap.xml /no-such-page; do
   ask "$path"
   expect_header x-robots-tag "noindex, nofollow" "$path with WEBSITE_NOINDEX=true"
 done

@@ -36,5 +36,5 @@ Gebruiksvoorwaarden: {{ site.app_url }}/voorwaarden · Privacybeleid: {{ site.ap
 
 - {{ site.url }}/ — home (Nederlands)
 - {{ site.url }}/en/ — home (English)
-- {{ site.url }}/veelgestelde-vragen/ — veelgestelde vragen
-- {{ site.url }}/en/faq/ — frequently asked questions
+- {{ site.url }}/veelgestelde-vragen — veelgestelde vragen
+- {{ site.url }}/en/faq — frequently asked questions

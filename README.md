@@ -57,8 +57,8 @@ The hero's examples and the cut-outs in the features section are drawn in HTML (
 there are no screenshots to keep up to date.
 
 ### Legal pages
-The privacy statement (`/privacy/`), the general terms (`/voorwaarden/`) and the withdrawal form
-(`/herroepingsformulier/`) are written and reviewed as drafts in the app's repository (`5. legal/` in Fornelo), with
+The privacy statement (`/privacy`), the general terms (`/voorwaarden`) and the withdrawal form
+(`/herroepingsformulier`) are written and reviewed as drafts in the app's repository (`5. legal/` in Fornelo), with
 notes for the lawyer in them. `scripts/legal-pages.mjs` writes the pages from those drafts, without the notes and the
 list of open points; the pages are committed like the built CSS. After a draft changed:
 
@@ -71,6 +71,12 @@ say they are a draft and carry `noindex`; it is off since 4 December 2026, when 
 a lawyer (best effort; the drafts keep the notes on what we were unsure of). They are not in the sitemap until they
 exist in English too, since its entries pair a Dutch and an English page.
 The web app, the mobile apps and the mails link to these addresses, so a page that moves has to move there too.
+
+### Addresses
+A page's address has no slash at the end: `/privacy`, `/veelgestelde-vragen`, `/en/faq` (its `permalink`, which makes
+Jekyll write `privacy.html`). Only the home pages, `/` and `/en/`, are directories. Until December 2026 every address
+ended in a slash, and links to those keep working: the image's nginx answers them with a 301, and on GitHub Pages,
+which has no redirects, the 404 page sends the browser on.
 
 ## Where it runs
 On GitHub Pages. `.github/workflows/pages.yml` runs on every push to `main`: it builds the site with Jekyll from
