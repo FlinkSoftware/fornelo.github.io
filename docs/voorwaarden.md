@@ -3,7 +3,7 @@ layout: legal
 lang: nl
 title: "Algemene voorwaarden"
 description: "De afspraken tussen jou en Fornelo: je account, abonnementen, betalen, opzeggen, je bedenktijd en wat er met je recepten gebeurt."
-permalink: /voorwaarden/
+permalink: /voorwaarden
 ---
 {% comment %}Written by scripts/legal-pages.mjs from algemene-voorwaarden.md: change the draft and run the script again{% endcomment %}
 Versie van 4 december 2026
@@ -53,7 +53,7 @@ Een paar woorden die we steeds gebruiken:
 3. Je account is persoonlijk. Houd je wachtwoord voor jezelf. Wat er met je account gebeurt, komt voor jouw rekening,
    tenzij je er niets aan kon doen. Denk je dat iemand anders in je account kan, wijzig dan je wachtwoord en laat het
    ons weten.
-4. Hoe we met je gegevens omgaan, staat in onze [privacyverklaring](https://fornelo.nl/privacy/).
+4. Hoe we met je gegevens omgaan, staat in onze [privacyverklaring](https://fornelo.nl/privacy).
 
 ## 4. Wat Fornelo doet
 
@@ -138,7 +138,7 @@ Een paar woorden die we steeds gebruiken:
 1. Je mag een aankoop op de website **binnen 14 dagen na de betaling** zonder reden ongedaan maken.
 2. **Zo doe je dat.** In de web-app onder Instellingen › Abonnement staat tijdens de bedenktijd de knop "Hier
    de overeenkomst herroepen"; je bevestigt daarna één keer. Je mag ook het
-   [modelformulier voor herroeping](https://fornelo.nl/herroepingsformulier/) gebruiken of ons op een andere manier duidelijk laten weten dat je van de
+   [modelformulier voor herroeping](https://fornelo.nl/herroepingsformulier) gebruiken of ons op een andere manier duidelijk laten weten dat je van de
    aankoop afziet, bijvoorbeeld per e-mail aan support@fornelo.nl. We bevestigen je herroeping per e-mail, met datum
    en tijd.
 3. **Wat je terugkrijgt.** Je krijgt het hele bedrag terug dat je voor de aankoop hebt betaald, ook als je het

@@ -3,7 +3,7 @@ layout: legal
 lang: nl
 title: "Privacyverklaring"
 description: "Welke gegevens Fornelo van je verwerkt, waarom, hoe lang, met wie we ze delen en wat je er zelf over te zeggen hebt."
-permalink: /privacy/
+permalink: /privacy
 ---
 {% comment %}Written by scripts/legal-pages.mjs from privacyverklaring.md: change the draft and run the script again{% endcomment %}
 Laatst gewijzigd: 4 december 2026

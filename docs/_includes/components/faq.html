@@ -2,7 +2,7 @@
 {% assign lang = page.lang | default: site.default_lang | default: 'nl' %}
 {% assign i18n = site.data.i18n[lang] %}
 {% if include.all %}{% assign items = i18n.faq.items %}{% else %}{% assign items = i18n.faq.items | where: 'home', true %}{% endif %}
-{% if lang == 'en' %}{% assign faq_href = '/en/faq/' | relative_url %}{% else %}{% assign faq_href = '/veelgestelde-vragen/' | relative_url %}{% endif %}
+{% if lang == 'en' %}{% assign faq_href = '/en/faq' | relative_url %}{% else %}{% assign faq_href = '/veelgestelde-vragen' | relative_url %}{% endif %}
 <div id="faq-section" class="bg-gradient-to-br from-white via-gray-50 to-gray-100 py-16 sm:py-24 lg:py-32">
     <div class="mx-auto max-w-7xl px-6 lg:px-8">
         {% if include.all %}

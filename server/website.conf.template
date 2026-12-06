@@ -41,7 +41,7 @@ server {
 
     access_log /var/log/nginx/access.log website;
 
-    # /privacy becomes /privacy/ on the host the visitor asked: nginx knows neither that name nor the https in front.
+    # /privacy/ becomes /privacy on the host the visitor asked: nginx knows neither that name nor the https in front.
     absolute_redirect off;
 
     # The ones the app's gateway sets (deployments/helm/fornelo/templates/gateway.yaml in the Fornelo repository).
@@ -63,6 +63,21 @@ server {
     gzip_types text/css text/plain text/xml application/javascript application/json application/manifest+json application/xml image/svg+xml;
 
     error_page 404 /404.html;
+
+    # A page is a file named after its address, as GitHub Pages serves it: /privacy is privacy.html. A home page,
+    # / and /en/, is a directory's index.html.
+    location / {
+        try_files $uri $uri.html $uri/ =404;
+    }
+
+    # The addresses ended in a slash until December 2026 (/privacy/), and the apps, the mails and other sites still
+    # link to them that way: such an address goes on to the page without it, for good.
+    location ~ ^(?<page>/.+)/$ {
+        if (-f $document_root$page.html) {
+            return 301 $page$is_args$args;
+        }
+        try_files ${page}/index.html =404;
+    }
 
     location = /healthz {
         access_log off;

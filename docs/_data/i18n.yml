@@ -302,11 +302,11 @@ nl:
     made_by: "Fornelo is een product van"
     legal:
       - label: "Algemene voorwaarden"
-        href: "/voorwaarden/"
+        href: "/voorwaarden"
       - label: "Privacyverklaring"
-        href: "/privacy/"
+        href: "/privacy"
       - label: "Herroepingsformulier"
-        href: "/herroepingsformulier/"
+        href: "/herroepingsformulier"
     ideas:
       link: "Ideeën & suggesties"
       title: "Ideeën en suggesties"
@@ -327,7 +327,7 @@ nl:
       - label: "Prijzen"
         href: "#pricing-section"
       - label: "Veelgestelde vragen"
-        href: "/veelgestelde-vragen/"
+        href: "/veelgestelde-vragen"
     app_title: "De app"
     app_links:
       - label: "Inloggen"
@@ -655,11 +655,11 @@ en:
     # The legal pages exist in Dutch only so far: these lead to the Dutch pages until the English ones are written
     legal:
       - label: "General terms (Dutch)"
-        href: "/voorwaarden/"
+        href: "/voorwaarden"
       - label: "Privacy statement (Dutch)"
-        href: "/privacy/"
+        href: "/privacy"
       - label: "Withdrawal form (Dutch)"
-        href: "/herroepingsformulier/"
+        href: "/herroepingsformulier"
     ideas:
       link: "Ideas & suggestions"
       title: "Ideas and suggestions"
@@ -680,7 +680,7 @@ en:
       - label: "Pricing"
         href: "#pricing-section"
       - label: "FAQ"
-        href: "/en/faq/"
+        href: "/en/faq"
     app_title: "The app"
     app_links:
       - label: "Sign in"

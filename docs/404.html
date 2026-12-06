@@ -6,6 +6,17 @@ permalink: /404.html
 sitemap: false
 noindex: true
 ---
+{% comment %}
+Until December 2026 the pages' addresses ended in a slash (/privacy/), and the apps, the mails and other sites still
+link to them that way. GitHub Pages has no redirects of its own, so the 404 page sends such an address on to the
+page without the slash, query string and #section included. The image's nginx does it before this page is reached.
+{% endcomment %}
+<script>
+  (function () {
+    var path = location.pathname.replace(/\/+$/, '');
+    if (path && path !== location.pathname) location.replace(path + location.search + location.hash);
+  })();
+</script>
 
 <section class="relative overflow-hidden bg-gradient-to-br from-white via-gray-50 to-gray-100 py-24">
   <div class="mx-auto max-w-5xl px-6 lg:px-8">

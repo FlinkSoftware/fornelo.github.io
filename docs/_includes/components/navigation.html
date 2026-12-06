@@ -3,10 +3,10 @@
 {% assign i18n = site.data.i18n[lang] %}
 {% if lang == 'en' %}
 {% assign home_href = '/en/' | relative_url %}
-{% assign faq_href = '/en/faq/' | relative_url %}
+{% assign faq_href = '/en/faq' | relative_url %}
 {% else %}
 {% assign home_href = '/' | relative_url %}
-{% assign faq_href = '/veelgestelde-vragen/' | relative_url %}
+{% assign faq_href = '/veelgestelde-vragen' | relative_url %}
 {% endif %}
 {% assign feature_href = home_href | append: '#feature-section' %}
 {% assign pricing_href = home_href | append: '#pricing-section' %}
