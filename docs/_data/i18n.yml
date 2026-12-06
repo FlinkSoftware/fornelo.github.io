@@ -201,10 +201,10 @@ nl:
         cta: "Gratis beginnen"
       - name: "Premium"
         description: "Voor wie de kookboekenkast wil leegscannen."
-        price: "€ 2,99"
-        price_number: "2.99"
+        price: "€ 3,99"
+        price_number: "3.99"
         period: "/ maand"
-        alternatives: "Of € 24,99 per jaar."
+        alternatives: "Of € 29,99 per jaar, ruim 35% voordeliger."
         highlighted: true
         bullets:
           - "Alles van Gratis"
@@ -214,10 +214,10 @@ nl:
         cta: "14 dagen gratis proberen"
       - name: "Familie"
         description: "Voor een huishouden dat samen kookt."
-        price: "€ 4,99"
-        price_number: "4.99"
+        price: "€ 6,99"
+        price_number: "6.99"
         period: "/ maand"
-        alternatives: "Of € 39,99 per jaar."
+        alternatives: "Of € 49,99 per jaar, ruim 35% voordeliger."
         bullets:
           - "Alles van Premium"
           - "300 AI-scans per maand"
@@ -241,7 +241,7 @@ nl:
         answer: "Een gedrukte pagina leest het bijna altijd goed, ook met twee kolommen, cursieve opmerkingen of een tweede ingrediëntenlijst, en Fornelo zegt erbij hoe zeker het was. Handgeschreven recepten leest Fornelo nog niet; die typ je zelf in. Je kijkt elk recept na voordat je het bevestigt, en de uitgelezen tekst en de foto blijven bij het recept staan, zodat je altijd kunt terugkijken."
         home: true
       - question: "Wat is een AI-scan, en wat telt mee?"
-        answer: "Elke keer dat Fornelo een foto of een link voor je uitleest, is één AI-scan. Een recept met drie foto's is dus één scan. Zelf een recept intypen telt nooit mee. Gratis heb je er 10 per maand, Premium 100 en Familie 300, voor het hele receptenboek samen."
+        answer: "Elke foto die Fornelo voor je uitleest, is één AI-scan, en een link ook. Een recept met drie foto's is dus drie scans. Lukt het uitlezen niet door een fout bij ons, dan krijg je de scans terug. Zelf een recept intypen telt nooit mee. Gratis heb je er 10 per maand, Premium 100 en Familie 300, voor het hele receptenboek samen."
         home: true
       - question: "Werkt Fornelo op mijn telefoon?"
         answer: "Ja. Er zijn apps voor iPhone en Android, en Fornelo werkt in elke moderne browser. Je logt overal in met hetzelfde account; wat je op je telefoon scant, staat meteen op je computer. De apps houden je receptenboek ook lokaal bij, zodat je zonder bereik kunt lezen en koken."
@@ -553,10 +553,10 @@ en:
         cta: "Start for free"
       - name: "Premium"
         description: "For scanning the whole cookbook shelf."
-        price: "€ 2.99"
-        price_number: "2.99"
+        price: "€ 3.99"
+        price_number: "3.99"
         period: "/ month"
-        alternatives: "Or € 24.99 a year."
+        alternatives: "Or € 29.99 a year, over 35% cheaper."
         highlighted: true
         bullets:
           - "Everything in Free"
@@ -566,10 +566,10 @@ en:
         cta: "Try 14 days for free"
       - name: "Family"
         description: "For a household that cooks together."
-        price: "€ 4.99"
-        price_number: "4.99"
+        price: "€ 6.99"
+        price_number: "6.99"
         period: "/ month"
-        alternatives: "Or € 39.99 a year."
+        alternatives: "Or € 49.99 a year, over 35% cheaper."
         bullets:
           - "Everything in Premium"
           - "300 AI scans a month"
@@ -593,7 +593,7 @@ en:
         answer: "A printed page it reads well nearly every time, two columns, notes in italics and a second ingredient list included, and Fornelo tells you how sure it was. Handwritten recipes Fornelo cannot read yet; those you type in yourself. You check every recipe before you confirm it, and the text that was read and the photo stay with the recipe, so you can always look back."
         home: true
       - question: "What is an AI scan, and what counts?"
-        answer: "Every time Fornelo reads a photo or a link for you is one AI scan. A recipe with three photos is one scan. Typing a recipe in yourself never counts. Free gives you 10 a month, Premium 100 and Family 300, for the whole recipe book together."
+        answer: "Every photo Fornelo reads for you is one AI scan, and so is a link. A recipe with three photos is three scans. If reading fails through a fault on our side, you get the scans back. Typing a recipe in yourself never counts. Free gives you 10 a month, Premium 100 and Family 300, for the whole recipe book together."
         home: true
       - question: "Does Fornelo work on my phone?"
         answer: "Yes. There are apps for iPhone and Android, and Fornelo works in any modern browser. You sign in everywhere with the same account; what you scan on your phone is on your computer right away. The apps also keep your recipe book on the phone, so you can read and cook without signal."

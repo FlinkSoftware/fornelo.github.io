@@ -121,7 +121,7 @@ verwijdert.
 | Gegevens | Waarvoor | Grondslag |
 |---|---|---|
 | Welk abonnement je receptenboek heeft, wanneer het is gekocht, verlengd, opgezegd of herroepen, de bedragen en terugbetalingen | Je abonnement leveren en beheren | Uitvoering van de overeenkomst |
-| Het kenmerk van de betaling bij Mollie, of van de aankoop bij de App Store of Google Play | Controleren dat er betaald is, terugbetalen | Uitvoering van de overeenkomst |
+| Het kenmerk van de betaling bij Mollie (van Mollie's klantnummer voor de aankoop, van de eerste betaling en van elke verlenging, met het bedrag en de datum waarop de volgende afschrijving volgt), of van de aankoop bij de App Store of Google Play | Controleren dat er betaald is, verlengingen afschrijven, terugbetalen | Uitvoering van de overeenkomst |
 | De bovenstaande gegevens als onderdeel van onze administratie | De fiscale bewaarplicht | Wettelijke verplichting |
 | Of je al eens een gratis proefperiode hebt gehad | Eén proefperiode per persoon | Gerechtvaardigd belang (misbruik voorkomen) |
 
@@ -188,7 +188,8 @@ Daarnaast ontvangen deze partijen gegevens als zelfstandig verantwoordelijke, al
 - **Google, Microsoft of Apple**, als je daarmee inlogt. Zij weten dan dat je bij Fornelo inlogt.
 - **Apple (App Store) of Google (Google Play)**, als je in de app een abonnement koopt.
 - **Mollie B.V.** (Nederland), als je op de website betaalt. Mollie ontvangt wat je bij het betalen invult, het
-  bedrag en een kenmerk van je receptenboek, en verwerkt dat onder zijn eigen privacybeleid.
+  bedrag, de naam van het abonnement en een kenmerk van je aankoop, en verwerkt dat onder zijn eigen privacybeleid.
+  Je naam en e-mailadres geven wij niet aan Mollie door.
 
 We geven gegevens aan de overheid of een toezichthouder als de wet ons daartoe verplicht.
 

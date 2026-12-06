@@ -42,7 +42,7 @@ Een paar woorden die we steeds gebruiken:
 - **Receptenboek**: de verzameling recepten van één eigenaar, eventueel gedeeld met leden.
 - **Eigenaar**: wie het receptenboek heeft aangemaakt en het abonnement beheert.
 - **Lid**: wie door de eigenaar is uitgenodigd in een receptenboek.
-- **Scan**: het uitlezen van een of meer foto's van één recept door Fornelo.
+- **Scan**: het uitlezen van één foto van een receptpagina door Fornelo. Een recept van drie foto's kost drie scans.
 
 ## 3. Je account
 
@@ -77,12 +77,13 @@ Een paar woorden die we steeds gebruiken:
    |---|---|---|---|
    | Scans per maand, per receptenboek | 10 | 100 | 300 |
    | Leden in één receptenboek (de eigenaar meegeteld) | 1 | 1 | tot 6 |
-   | Per maand | — | € 2,99 | € 4,99 |
-   | Per jaar | — | € 24,99 | € 39,99 |
+   | Per maand | — | € 3,99 | € 6,99 |
+   | Per jaar | — | € 29,99 | € 49,99 |
 
 2. Het abonnement hoort bij een receptenboek en wordt afgesloten door de eigenaar.
 3. Scans gelden per kalendermaand. Wat je niet gebruikt, gaat niet mee naar de volgende maand. Een recept zelf
-   intypen kost geen scan. Mislukt een scan door een fout aan onze kant, dan telt hij in de regel niet mee.
+   intypen kost geen scan, en een recept opnieuw laten uitlezen kost weer een scan per foto. Mislukt het uitlezen
+   door een fout aan onze kant, dan tellen de scans in de regel niet mee.
 4. Voor iedereen gelden daarnaast technische grenzen die Fornelo werkbaar houden, zoals een maximum van 5.000
    recepten per receptenboek en 20 pagina's per recept. De app zegt het als je er een bereikt.
 5. Gebruik Fornelo zoals het bedoeld is: voor je eigen recepten en die van je gezin. Bij gebruik dat daar duidelijk

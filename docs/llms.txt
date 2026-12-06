@@ -27,8 +27,9 @@ Gebruiksvoorwaarden: {{ site.app_url }}/voorwaarden · Privacybeleid: {{ site.ap
 ## Prijzen (inclusief btw)
 
 - Gratis: € 0, 10 AI-scans per maand, onbeperkt recepten, één persoon.
-- Premium: € 2,99 per maand, € 24,99 per jaar of € 59,99 eenmalig (voor altijd); 100 AI-scans per maand, één persoon.
-- Familie: € 4,99 per maand, € 39,99 per jaar of € 99,99 eenmalig (voor altijd); 300 AI-scans per maand, tot zes leden in één receptenboek, gedeelde boodschappenlijst.
+- Premium: € 3,99 per maand of € 29,99 per jaar; 100 AI-scans per maand, één persoon.
+- Familie: € 6,99 per maand of € 49,99 per jaar; 300 AI-scans per maand, tot zes leden in één receptenboek, gedeelde boodschappenlijst.
+- Een AI-scan is één uitgelezen foto: een recept van drie pagina's kost drie scans.
 - Een abonnement per maand of per jaar begint voor nieuwe gebruikers met 14 dagen gratis; opzeggen kan altijd in de instellingen. Betalen op de website of in de app via de App Store of Google Play.
 
 ## Pagina's
