@@ -1,0 +1,12 @@
+/* Hallmark · checked: 2026-12-07 · genre: editorial (inferred) · surface: absolute, the app's own card white
+ * floor: 0 FAIL in the site's own CSS and markup; 48 still counts Tailwind's generated palette and the .dark theme block
+ * fixed: 7a, 10a, 15, 19, 26a, 26b, 30a, 34, 49a, 54, 63, 67, F1, F3, F4, F6, 38iii, 69 · structural: 8, 9, 44c, 58, 59, 77, 79 printed
+ * finish-review: subagent · 5 findings · 3 resolved, 1 answered (F5), 1 printed (9 and F15)
+ * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · waive 7b · --color-white and --color-black are Tailwind's own palette, --color-card is the app's card white · warming every Fornelo surface is a restyle the owner did not ask for */
+/* Hallmark · waive 39b · button.ideas-open sits among the footer's legal links and is sized as they are · the suggestions button is a text link in the small print row */
+/* Hallmark · waive 72 · the FAQ answers are folded inside closed details elements · a closed question measures its hidden answer past the box */
+/* Hallmark · reworded "Je recepten, allemaal op één plek." to "Jouw receptenboek, uit al je kookboeken." · 19 names the opener, in Dutch and in English ("Your recipes, all in one place.") */
+/* Hallmark · dropped the payoff band's own heading "Herken je dit?" ("Sound familiar?") · 69 names a section ending on its heading */
+/* Hallmark · answered F5 · the Fornelo mark before each answer is the owner's own device, named in the section's source comment */
+/* Hallmark · reworded straight quotes in the copy to typographic ones, among them the milk quote in the problems section · F1 asks for curly quotes in running copy */

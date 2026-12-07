@@ -7,17 +7,17 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid var(--color-primary);
-  outline-offset: 2px;
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
 }
 
-/* Skip to main content link (for screen readers and keyboard users) */
+/* Skip to main content link (for screen readers and keyboard users): above the screen until it has focus */
 .skip-to-main {
   position: absolute;
-  top: -9999px;
-  left: -9999px;
+  top: -10rem;
+  left: 10px;
   background: var(--color-primary);
-  color: white;
+  color: var(--color-on-primary);
   padding: 8px 12px;
   text-decoration: none;
   z-index: 10000;
@@ -27,8 +27,7 @@ textarea:focus-visible {
 
 .skip-to-main:focus {
   top: 10px;
-  left: 10px;
-  outline: 2px solid var(--color-white);
+  outline: 3px solid var(--color-ink);
   outline-offset: 2px;
 }
 
@@ -36,7 +35,7 @@ textarea:focus-visible {
 .bg-primary .body-large,
 .bg-primary .body-small,
 .bg-primary .body {
-  color: white;
+  color: var(--color-on-primary);
 }
 
 .text-gray-700 a {
@@ -60,22 +59,6 @@ textarea:focus-visible {
   justify-content: center;
 }
 
-button,
-a[href],
-input,
-select,
-textarea {
-  transition: outline-offset 0.2s ease;
-}
-
-button:focus-visible,
-a[href]:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible {
-  outline-offset: 3px;
-}
-
 button:disabled,
 input:disabled,
 select:disabled,
@@ -97,10 +80,6 @@ p, .body, .body-large, .body-small {
   line-height: 1.5;
 }
 
-:focus:not(:focus-visible) {
-  outline: none;
-}
-
 svg {
   color: inherit;
 }
@@ -118,7 +97,7 @@ details summary {
 }
 
 details summary:focus-visible {
-  outline: 3px solid var(--color-primary);
+  outline: 3px solid var(--color-focus);
   outline-offset: 2px;
   border-radius: 4px;
 }

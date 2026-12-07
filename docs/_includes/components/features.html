@@ -6,7 +6,7 @@
     <div class="mx-auto max-w-7xl px-6 lg:px-8">
         <div class="text-center mb-12 sm:mb-14">
             <h2 class="heading-2">
-                {{ i18n.features.title_prefix }} <span class="text-primary">{{ i18n.features.title_highlight }}</span>
+                {{ i18n.features.title_prefix }} {{ i18n.features.title_highlight }}
             </h2>
             <p class="mx-auto mt-5 max-w-2xl body-large text-gray-700">{{ i18n.features.intro }}</p>
         </div>
@@ -15,18 +15,15 @@
             {% for feature in i18n.features.sections %}
             <div class="flex flex-col {% cycle 'lg:flex-row', 'lg:flex-row-reverse' %} items-center gap-8 lg:gap-12 py-3 sm:py-4">
                 <div class="w-full lg:flex-[5_1_0%] lg:min-w-0 flex flex-col justify-center">
-                    <div class="eyebrow inline-block px-4 py-1.5 bg-primary/10 rounded-full w-fit">
-                        {{ feature.eyebrow }}
-                    </div>
                     {% if feature.title_words %}
                     {% comment %}One word of the title is typed in turn into a slot as wide as the longest, so the heading
                     does not move; without the effect the first word stays.{% endcomment %}
                     {% assign title_parts = feature.title | split: '{words}' %}
-                    <h3 class="mt-3 heading-3">{{ title_parts[0] }}<span class="typed-slot typed-start text-primary">{% for word in feature.title_words %}<span class="typed-sizer" aria-hidden="true">{{ word }}|</span>{% endfor %}<span class="typed-text" data-type-words="{{ feature.title_words | jsonify | escape }}">{{ feature.title_words | first }}</span></span>{{ title_parts[1] }}</h3>
+                    <h3 class="heading-3">{{ title_parts[0] }}<span class="typed-slot typed-start">{% for word in feature.title_words %}<span class="typed-sizer" aria-hidden="true">{{ word }}|</span>{% endfor %}<span class="typed-text" data-type-words="{{ feature.title_words | jsonify | escape }}">{{ feature.title_words | first }}</span></span>{{ title_parts[1] }}</h3>
                     {% else %}
-                    <h3 class="mt-3 heading-3">{{ feature.title }}</h3>
+                    <h3 class="heading-3">{{ feature.title }}</h3>
                     {% endif %}
-                    <p class="mt-4 body-large text-gray-700">{{ feature.body }}</p>
+                    <p class="mt-4 body-large text-gray-700"><strong class="font-semibold text-ink">{{ feature.eyebrow }}.</strong> {{ feature.body }}</p>
                     <ul class="mt-6 space-y-2 body-large text-gray-700">
                         {% for bullet in feature.bullets %}
                         <li class="flex items-start gap-3"><span class="text-primary font-bold flex-shrink-0 mt-0.5">✓</span> <span>{{ bullet }}</span></li>

@@ -5,15 +5,14 @@
     <div class="mx-auto max-w-7xl px-6 lg:px-8">
         <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:gap-16">
             <div class="min-w-0">
-                <div class="eyebrow inline-block px-4 py-1.5 bg-primary/10 rounded-full w-fit">{{ t.eyebrow }}</div>
-                <h2 class="mt-3 heading-2">{{ t.title_prefix }} <span class="text-primary">{{ t.title_highlight }}</span></h2>
+                <h2 class="heading-2">{{ t.title_prefix }} {{ t.title_highlight }}</h2>
                 <p class="mt-5 body-large text-gray-700">{{ t.body }}</p>
                 <ul class="mt-6 space-y-2 body-large text-gray-700">
                     {% for bullet in t.bullets %}
                     <li class="flex items-start gap-3"><span class="text-primary font-bold flex-shrink-0 mt-0.5">✓</span> <span>{{ bullet }}</span></li>
                     {% endfor %}
                 </ul>
-                <a href="#pricing-section" class="button-primary mt-8 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3.5 shadow-md hover:bg-primary-hover transition-all sm:w-auto">
+                <a href="#pricing-section" class="button-primary mt-8 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3 shadow-md hover:bg-primary-hover transition-colors sm:w-auto">
                     {{ t.cta }}
                     <svg class="h-4 w-4 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l5 5-5 5"/></svg>
                 </a>

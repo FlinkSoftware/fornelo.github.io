@@ -4,9 +4,9 @@ nl:
     category: "Receptenapp"
     features:
       - "Een foto van een kookboekpagina of tijdschrift wordt een recept: ingrediënten, stappen, tijd, porties, keuken en tags"
-      - "Meerdere pagina's per recept; de uitgelezen tekst blijft bij het recept"
+      - "Meerdere pagina’s per recept; de uitgelezen tekst blijft bij het recept"
       - "Recepten van websites via de link, of zelf intypen (telt niet als AI-scan)"
-      - "Zoeken op ingrediënt, keukengerei, tag, keuken, tijd en moeilijkheid; 'Wat heb ik in huis?'"
+      - "Zoeken op ingrediënt, keukengerei, tag, keuken, tijd en moeilijkheid; ‘Wat heb ik in huis?’"
       - "Kookmodus: scherm blijft aan, stappen afvinken, timers uit de stappen, porties schalen"
       - "Boodschappenlijst die ingrediënten combineert, zonder je basisvoorraad; live gedeeld met je gezin"
       - "Collecties, een recept delen met een link, prullenbak"
@@ -34,7 +34,6 @@ nl:
   hero:
     announcement_badge: "Nieuw"
     announcement: "Fornelo voor iPhone en Android"
-    kicker: "Jouw receptenboek, uit al je kookboeken"
     title: "Maak een foto van het recept. Fornelo typt het over."
     subtitle: "Uit een kookboek, een tijdschrift of van een website: Fornelo leest de foto en maakt er een recept van dat je kunt doorzoeken, schalen en op de boodschappenlijst zetten. Op je telefoon, tablet en computer."
     cta_primary: "Gratis beginnen"
@@ -52,9 +51,8 @@ nl:
     caption: "en dit staat er in je receptenboek."
 
   app_band:
-    eyebrow: "Voor iPhone en Android"
     title: "Je receptenboek in je broekzak, ook zonder bereik."
-    body: "De apps houden je hele receptenboek lokaal bij, met de foto's. In de supermarkt zonder bereik of op een camping: je recepten en je boodschappenlijst staan er gewoon."
+    body: "De apps voor iPhone en Android houden je hele receptenboek lokaal bij, met de foto’s. In de supermarkt zonder bereik of op een camping: je recepten en je boodschappenlijst staan er gewoon."
     bullets:
       - "Scannen met de documentscanner van je telefoon, of deel een foto naar Fornelo"
       - "Timers die doorlopen op het vergrendelscherm en een melding geven als ze aflopen"
@@ -64,16 +62,15 @@ nl:
     phones:
       - src: "/images/fornelo/ios-cook-running.webp"
         alt: "De kookmodus op een iPhone: stap 1 van Shakshuka met feta met een lopende timer van 5 minuten"
-        caption: "iPhone · kookmodus"
+        caption: "Kookmodus op iPhone"
       - src: "/images/fornelo/android-detail.webp"
         alt: "Een recept op een Android-telefoon: de foto, tags, collecties en de tijd van Shakshuka met feta"
-        caption: "Android · recept"
+        caption: "Recept op Android"
 
   process:
     title: "Herken je dit?"
     intro: "Vijf momenten uit een gewone week in de keuken."
     payoff:
-      title: "Herken je dit?"
       text: "Dan is Fornelo voor jou gemaakt. Begin gratis, met 10 AI-scans per maand en zoveel recepten als je wilt."
       cta: "Gratis beginnen"
     items:
@@ -81,7 +78,7 @@ nl:
         questions: "Welk boek was het ook alweer? Welke pagina? En wie heeft het geleend?"
         answer: "Eén foto en het recept staat in Fornelo. Doorzoekbaar, op al je apparaten, mét de foto van de pagina erbij."
       - lead: "Die tijdschriftpagina staat in je fotorol."
-        questions: "Tussen vierduizend andere foto's. Zoeken op 'nasi' helpt daar niet."
+        questions: "Tussen vierduizend andere foto’s. Zoeken op ‘nasi’ helpt daar niet."
         answer: "Fornelo leest de pagina uit en maakt er een recept van. De foto zelf blijft erbij bewaard."
       - lead: "Je staat in de supermarkt."
         questions: "Wat had je ook alweer nodig voor dat recept? En hoeveel?"
@@ -89,7 +86,7 @@ nl:
       - lead: "Het recept is voor vier. Jullie zijn met zes."
         questions: "Hoofdrekenen boven een pan, met een telefoon die steeds op zwart gaat."
         answer: "Schuif de porties naar zes en elke hoeveelheid rekent mee. In de kookmodus blijft het scherm aan."
-      - lead: "\"Heb jij de melk gehaald?\" \"Ik dacht dat jij…\""
+      - lead: "“Heb jij de melk gehaald?” “Ik dacht dat jij…”"
         questions: "Twee boodschappenlijstjes, drie telefoons, één huishouden."
         answer: "Met Familie delen jullie één lijst. Wat de een in het mandje legt, verdwijnt bij de ander van de lijst. Meteen."
 
@@ -107,9 +104,9 @@ nl:
           - "een tijdschrift."
           - "een schermafbeelding."
           - "een website."
-        body: "Maak een foto van de pagina, of van meerdere pagina's als het recept doorloopt. Fornelo leest de tekst, haalt het recept eruit en zet het klaar om te controleren: titel, ingrediënten met hoeveelheden, stappen, tijd, porties, keuken en tags. Jij kijkt het na en bevestigt. Cursieve opmerkingen, twee kolommen, een tweede ingrediëntenlijst: het mag."
+        body: "Maak een foto van de pagina, of van meerdere pagina’s als het recept doorloopt. Fornelo leest de tekst, haalt het recept eruit en zet het klaar om te controleren: titel, ingrediënten met hoeveelheden, stappen, tijd, porties, keuken en tags. Jij kijkt het na en bevestigt. Cursieve opmerkingen, twee kolommen, een tweede ingrediëntenlijst: het mag."
         bullets:
-          - "Gedrukte pagina's uit boeken en tijdschriften; het geeft aan hoe zeker het was"
+          - "Gedrukte pagina’s uit boeken en tijdschriften; het geeft aan hoe zeker het was"
           - "Een recept van een website: plak de link"
           - "Zelf intypen kan altijd en telt nooit als AI-scan"
         layout: "overlap"
@@ -118,7 +115,7 @@ nl:
           poster: "/images/fornelo/scan-poster.webp"
           width: 880
           height: 880
-          alt: "Fornelo leest een pagina uit: foto's geüpload, tekst herkennen, ingrediënten en stappen herkennen, klaarzetten om te zoeken"
+          alt: "Fornelo leest een pagina uit: foto’s geüpload, tekst herkennen, ingrediënten en stappen herkennen, klaarzetten om te zoeken"
         images:
           - src: "/images/fornelo/web-add-review.webp"
             width: 1600
@@ -127,20 +124,20 @@ nl:
 
       - eyebrow: "Zoeken"
         title: "Zoek zoals je denkt."
-        body: "Typ 'courgette zonder noten onder 30 minuten' en Fornelo begrijpt wat je bedoelt. Zoek op ingrediënt, keukengerei, tag, keuken, tijd of moeilijkheid, en zie bij elk resultaat waarom het past. Of draai het om: vink aan wat je in huis hebt en zie wat je ermee kunt maken."
+        body: "Typ ‘courgette zonder noten onder 30 minuten’ en Fornelo begrijpt wat je bedoelt. Zoek op ingrediënt, keukengerei, tag, keuken, tijd of moeilijkheid, en zie bij elk resultaat waarom het past. Of draai het om: vink aan wat je in huis hebt en zie wat je ermee kunt maken."
         bullets:
           - "Op ingrediënt, keukengerei, tag, keuken, tijd en moeilijkheid"
-          - "'Wat heb ik in huis?' zoekt vanuit je voorraad"
+          - "‘Wat heb ik in huis?’ zoekt vanuit je voorraad"
           - "Een zoekopdracht is een link: bewaar hem of deel hem"
         images:
           - src: "/images/fornelo/web-search.webp"
             width: 1600
             height: 1114
-            alt: "Zoeken naar 'courgette onder 30 minuten': Fornelo leest het als hoogstens 30 minuten en vindt drie recepten"
+            alt: "Zoeken naar ‘courgette onder 30 minuten’: Fornelo leest het als hoogstens 30 minuten en vindt drie recepten"
 
       - eyebrow: "Koken"
         title: "Kookmodus, met timers die zichzelf zetten."
-        body: "Staat er '15 minuten koken' in een stap, dan staat er een timer naast. Het scherm blijft aan, je vinkt stappen en ingrediënten af, en je schaalt de porties voordat je begint: elke hoeveelheid rekent mee. Vette vingers? Een tik op de stap is genoeg."
+        body: "Staat er ‘15 minuten koken’ in een stap, dan staat er een timer naast. Het scherm blijft aan, je vinkt stappen en ingrediënten af, en je schaalt de porties voordat je begint: elke hoeveelheid rekent mee. Vette vingers? Een tik op de stap is genoeg."
         bullets:
           - "Timers uit de stappen, ook meerdere tegelijk"
           - "Porties schalen, hoeveelheden rekenen mee"
@@ -172,14 +169,13 @@ nl:
 
     bottom_cards:
       - title: "Collecties"
-        body: "Groepeer recepten zoals jij wilt: weekmenu's, kerst, snelle doordeweekse avonden. Een recept mag in meer dan één collectie."
+        body: "Groepeer recepten zoals jij wilt: weekmenu’s, kerst, snelle doordeweekse avonden. Een recept mag in meer dan één collectie."
       - title: "Delen met een link"
         body: "Stuur een recept naar iemand zonder Fornelo. Die opent de link en ziet het recept, netjes opgemaakt. Jij kunt de link altijd weer intrekken."
       - title: "Jouw gegevens zijn van jou"
-        body: "Download je hele receptenboek met foto's als zip, en je persoonsgegevens als JSON. Je account verwijderen doe je zelf, in één keer."
+        body: "Download je hele receptenboek met foto’s als zip, en je persoonsgegevens als JSON. Je account verwijderen doe je zelf, in één keer."
 
   family:
-    eyebrow: "Familie"
     title_prefix: "Eén receptenboek"
     title_highlight: "voor het hele gezin"
     body: "Met Familie delen tot zes mensen één receptenboek, ieder met een eigen inlog. Wat de een scant, ziet de ander. Collecties, de boodschappenlijst en de recepten zijn van jullie samen, en ieder houdt daarnaast een eigen receptenboek als hij dat wil."
@@ -253,7 +249,7 @@ nl:
         answer: "Een gedrukte pagina leest het bijna altijd goed, ook met twee kolommen, cursieve opmerkingen of een tweede ingrediëntenlijst, en Fornelo zegt erbij hoe zeker het was. Handgeschreven recepten leest Fornelo nog niet; die typ je zelf in. Je kijkt elk recept na voordat je het bevestigt, en de uitgelezen tekst en de foto blijven bij het recept staan, zodat je altijd kunt terugkijken."
         home: true
       - question: "Wat is een AI-scan, en wat telt mee?"
-        answer: "Elke foto die Fornelo voor je uitleest, is één AI-scan, en een link ook. Een recept met drie foto's is dus drie scans. Lukt het uitlezen niet door een fout bij ons, dan krijg je de scans terug. Zelf een recept intypen telt nooit mee. Gratis heb je er 10 per maand, Premium 100 en Familie 300, voor het hele receptenboek samen."
+        answer: "Elke foto die Fornelo voor je uitleest, is één AI-scan, en een link ook. Een recept met drie foto’s is dus drie scans. Lukt het uitlezen niet door een fout bij ons, dan krijg je de scans terug. Zelf een recept intypen telt nooit mee. Gratis heb je er 10 per maand, Premium 100 en Familie 300, voor het hele receptenboek samen."
         home: true
       - question: "Werkt Fornelo op mijn telefoon?"
         answer: "Ja. Er zijn apps voor iPhone en Android, en Fornelo werkt in elke moderne browser. Je logt overal in met hetzelfde account; wat je op je telefoon scant, staat meteen op je computer. De apps houden je receptenboek ook lokaal bij, zodat je zonder bereik kunt lezen en koken."
@@ -266,9 +262,9 @@ nl:
       - question: "Kan ik recepten van websites toevoegen?"
         answer: "Ja. Plak de link en Fornelo haalt het recept op, net als bij een foto. Het telt als één AI-scan. Een schermafbeelding van een recept werkt ook: die scan je als foto."
       - question: "Werkt het offline?"
-        answer: "In de apps voor iPhone en Android: ja, lezen en koken. Je hele receptenboek staat op je telefoon, met de foto's, en de boodschappenlijst is zonder bereik af te vinken. Scannen, bewerken en beheren hebben verbinding nodig. In de browser is er altijd verbinding nodig."
-      - question: "Wat gebeurt er met mijn foto's en gegevens?"
-        answer: "Je recepten en foto's zijn van jou. Ze staan in je eigen receptenboek en Fornelo gebruikt ze nergens anders voor. Wil je meehelpen het uitlezen te verbeteren, dan kun je dat aanzetten; dan gebruiken we de uitgelezen tekst en je correcties, zonder foto's en zonder gegevens over jou, en nooit van recepten die je als eigen of familierecept markeert. Je kunt je hele receptenboek downloaden als zip en je account zelf verwijderen."
+        answer: "In de apps voor iPhone en Android: ja, lezen en koken. Je hele receptenboek staat op je telefoon, met de foto’s, en de boodschappenlijst is zonder bereik af te vinken. Scannen, bewerken en beheren hebben verbinding nodig. In de browser is er altijd verbinding nodig."
+      - question: "Wat gebeurt er met mijn foto’s en gegevens?"
+        answer: "Je recepten en foto’s zijn van jou. Ze staan in je eigen receptenboek en Fornelo gebruikt ze nergens anders voor. Wil je meehelpen het uitlezen te verbeteren, dan kun je dat aanzetten; dan gebruiken we de uitgelezen tekst en je correcties, zonder foto’s en zonder gegevens over jou, en nooit van recepten die je als eigen of familierecept markeert. Je kunt je hele receptenboek downloaden als zip en je account zelf verwijderen."
         home: true
       - question: "Hoe betaal ik, en kan ik opzeggen?"
         answer: "Op de website, of in de app via de App Store of Google Play. Een abonnement per maand of per jaar begint met 14 dagen gratis; zeg je in die tijd op, dan betaal je niets. Daarna kun je altijd opzeggen in je instellingen. Per maand houd je je abonnement tot het einde van de maand waarvoor je hebt betaald. Per jaar loopt het eerste jaar uit; een jaar dat vanzelf is verlengd, kun je met een maand opzegtermijn stoppen en krijg je de rest terug. Alle prijzen zijn inclusief btw."
@@ -284,8 +280,8 @@ nl:
     page_intro: "Wat mensen ons vragen voordat ze beginnen. Staat jouw vraag er niet bij? Mail ons."
 
   footer_cta:
-    title_prefix: "Je recepten,"
-    title_highlight: "allemaal op één plek."
+    title_prefix: "Jouw receptenboek,"
+    title_highlight: "uit al je kookboeken."
     intro: "Begin met de foto van dat ene recept dat je steeds kwijt bent. Over een paar minuten staat het in je receptenboek, op al je apparaten."
     pricing_cta: "Bekijk de prijzen"
     questions: "Vragen? Stuur een e-mail naar"
@@ -301,8 +297,8 @@ nl:
     band_prefix: "Ken je iemand die"
     band_phrases:
       - "uit kookboeken kookt?"
-      - "oma's recepten bewaart? ❤️"
-      - "altijd de melk vergeet? 😉"
+      - "oma’s recepten bewaart?"
+      - "altijd de melk vergeet?"
     band_text: "Een vriendin, je zus, de buurman met die kast vol kookboeken: stuur Fornelo door. Dan staan hun recepten straks ook op één plek."
     band_share_text: "Fornelo: maak een foto van een recept en het staat in je receptenboek, doorzoekbaar en op de boodschappenlijst."
 
@@ -356,10 +352,8 @@ nl:
     language_title: "Taal"
     languages:
       - label: "Nederlands"
-        flag: "🇳🇱"
         href: "/"
       - label: "English"
-        flag: "🇬🇧"
         href: "/en/"
 
 en:
@@ -370,12 +364,12 @@ en:
       - "A photo of a cookbook page or magazine becomes a recipe: ingredients, steps, time, servings, cuisine and tags"
       - "Several pages per recipe; the text that was read stays with the recipe"
       - "Recipes from websites through the link, or typed in yourself (not an AI scan)"
-      - "Search by ingredient, equipment, tag, cuisine, time and difficulty; 'What do I have in?'"
+      - "Search by ingredient, equipment, tag, cuisine, time and difficulty; ‘What do I have in?’"
       - "Cooking mode: the screen stays on, tick off steps, timers from the steps, scale servings"
       - "A shopping list that combines ingredients, without your staples; shared live with your family"
       - "Collections, sharing a recipe with a link, a bin"
       - "One recipe book for up to six people (Family)"
-      - "Apps for iPhone and Android, with offline reading and cooking, the system's document scanner and timers on the lock screen"
+      - "Apps for iPhone and Android, with offline reading and cooking, the system’s document scanner and timers on the lock screen"
       - "Sign in with e-mail, Google, Microsoft or Apple"
       - "Download your data and delete your account, whenever you want"
       - "Dutch and English, light and dark"
@@ -398,7 +392,6 @@ en:
   hero:
     announcement_badge: "New"
     announcement: "Fornelo for iPhone and Android"
-    kicker: "Your recipe book, from all your cookbooks"
     title: "Take a photo of the recipe. Fornelo types it out."
     subtitle: "From a cookbook, a magazine or a website: Fornelo reads the photo and turns it into a recipe you can search, scale and put on the shopping list. On your phone, tablet and computer."
     cta_primary: "Start for free"
@@ -416,11 +409,10 @@ en:
     caption: "and this is what is in your recipe book."
 
   app_band:
-    eyebrow: "For iPhone and Android"
     title: "Your recipe book in your pocket, even without signal."
-    body: "The apps keep your whole recipe book on your phone, photos included. In a supermarket without signal or at a campsite: your recipes and your shopping list are simply there."
+    body: "The apps for iPhone and Android keep your whole recipe book on your phone, photos included. In a supermarket without signal or at a campsite: your recipes and your shopping list are simply there."
     bullets:
-      - "Scan with your phone's document scanner, or share a photo to Fornelo"
+      - "Scan with your phone’s document scanner, or share a photo to Fornelo"
       - "Timers that keep counting on the lock screen and ring when they are done"
       - "A notification as soon as a recipe has been read"
       - "Lock with Face ID or your fingerprint"
@@ -428,16 +420,15 @@ en:
     phones:
       - src: "/images/fornelo/en-ios-cook-running.webp"
         alt: "Cooking mode on an iPhone: step 1 of Shakshuka with feta with a running 5-minute timer"
-        caption: "iPhone · cooking mode"
+        caption: "Cooking mode on iPhone"
       - src: "/images/fornelo/en-android-detail.webp"
         alt: "A recipe on an Android phone: the photo, tags, collections and time of Shakshuka with feta"
-        caption: "Android · recipe"
+        caption: "Recipe on Android"
 
   process:
     title: "Sound familiar?"
     intro: "Five moments from an ordinary week in the kitchen."
     payoff:
-      title: "Sound familiar?"
       text: "Then Fornelo was made for you. Start for free, with 10 AI scans a month and as many recipes as you like."
       cta: "Start for free"
     items:
@@ -445,7 +436,7 @@ en:
         questions: "Which book was it again? Which page? And who borrowed it?"
         answer: "One photo and the recipe is in Fornelo. Searchable, on all your devices, with the photo of the page next to it."
       - lead: "That magazine page is in your camera roll."
-        questions: "Among four thousand other photos. Searching for 'nasi' does not help there."
+        questions: "Among four thousand other photos. Searching for ‘nasi’ does not help there."
         answer: "Fornelo reads the page and turns it into a recipe. The photo itself stays with it."
       - lead: "You are standing in the supermarket."
         questions: "What did you need for that recipe again? And how much?"
@@ -453,9 +444,9 @@ en:
       - lead: "The recipe serves four. There are six of you."
         questions: "Mental arithmetic over a pan, with a phone that keeps going dark."
         answer: "Slide the servings to six and every amount follows. In cooking mode the screen stays on."
-      - lead: "\"Did you get the milk?\" \"I thought you…\""
+      - lead: "“Did you get the milk?” “I thought you…”"
         questions: "Two shopping lists, three phones, one household."
-        answer: "With Family you share one list. What one of you puts in the basket disappears from the other's list. Instantly."
+        answer: "With Family you share one list. What one of you puts in the basket disappears from the other’s list. Instantly."
 
   features:
     enlarge: "Enlarge"
@@ -491,20 +482,20 @@ en:
 
       - eyebrow: "Search"
         title: "Search the way you think."
-        body: "Type 'courgette without nuts under 30 minutes' and Fornelo understands what you mean. Search by ingredient, equipment, tag, cuisine, time or difficulty, and see for every result why it matches. Or turn it around: tick what you have in and see what you can make with it."
+        body: "Type ‘courgette without nuts under 30 minutes’ and Fornelo understands what you mean. Search by ingredient, equipment, tag, cuisine, time or difficulty, and see for every result why it matches. Or turn it around: tick what you have in and see what you can make with it."
         bullets:
           - "By ingredient, equipment, tag, cuisine, time and difficulty"
-          - "'What do I have in?' searches from your pantry"
+          - "‘What do I have in?’ searches from your pantry"
           - "A search is a link: bookmark it or share it"
         images:
           - src: "/images/fornelo/en-web-search.webp"
             width: 1600
             height: 1114
-            alt: "Searching for 'courgette under 30 minutes': Fornelo reads it as at most 30 minutes and finds three recipes"
+            alt: "Searching for ‘courgette under 30 minutes’: Fornelo reads it as at most 30 minutes and finds three recipes"
 
       - eyebrow: "Cooking"
         title: "Cooking mode, with timers that set themselves."
-        body: "Does a step say 'boil for 15 minutes'? Then a timer sits next to it. The screen stays on, you tick off steps and ingredients, and you scale the servings before you start: every amount follows. Greasy fingers? A tap on the step is enough."
+        body: "Does a step say ‘boil for 15 minutes’? Then a timer sits next to it. The screen stays on, you tick off steps and ingredients, and you scale the servings before you start: every amount follows. Greasy fingers? A tap on the step is enough."
         bullets:
           - "Timers from the steps, several at once if you like"
           - "Scale the servings, the amounts follow"
@@ -543,7 +534,6 @@ en:
         body: "Download your whole recipe book with photos as a zip, and your personal data as JSON. You delete your account yourself, in one go."
 
   family:
-    eyebrow: "Family"
     title_prefix: "One recipe book"
     title_highlight: "for the whole household"
     body: "With Family up to six people share one recipe book, each with their own sign-in. What one of you scans, the others see. Collections, the shopping list and the recipes are yours together, and everyone can keep a recipe book of their own beside it."
@@ -635,7 +625,7 @@ en:
         answer: "Your recipes and photos are yours. They live in your own recipe book and Fornelo uses them for nothing else. If you want to help improve the reading, you can switch that on; we then use the text that was read and your corrections, without photos and without data about you, and never from recipes you mark as your own or a family recipe. You can download your whole recipe book as a zip and delete your account yourself."
         home: true
       - question: "How do I pay, and can I cancel?"
-        answer: "On the website, or in the app through the App Store or Google Play. A monthly or yearly subscription starts with 14 days for free; cancel in that time and you pay nothing. After that you can cancel at any time in your settings. Monthly, you keep your plan until the end of the month you paid for. Yearly, the first year runs its course; a year that renewed by itself can be stopped with one month's notice, and you get the rest back. All prices include VAT."
+        answer: "On the website, or in the app through the App Store or Google Play. A monthly or yearly subscription starts with 14 days for free; cancel in that time and you pay nothing. After that you can cancel at any time in your settings. Monthly, you keep your plan until the end of the month you paid for. Yearly, the first year runs its course; a year that renewed by itself can be stopped with one month’s notice, and you get the rest back. All prices include VAT."
         home: true
       - question: "Can I share a recipe with someone without Fornelo?"
         answer: "Yes. Make a share link at the recipe and send it on. Whoever opens it sees the recipe, neatly laid out, without an account. You can withdraw the link at any time."
@@ -648,8 +638,8 @@ en:
     page_intro: "What people ask us before they start. Is your question not here? E-mail us."
 
   footer_cta:
-    title_prefix: "Your recipes,"
-    title_highlight: "all in one place."
+    title_prefix: "Your recipe book,"
+    title_highlight: "from all your cookbooks."
     intro: "Start with a photo of that one recipe you keep losing. In a few minutes it is in your recipe book, on all your devices."
     pricing_cta: "See pricing"
     questions: "Questions? Send an e-mail to"
@@ -665,8 +655,8 @@ en:
     band_prefix: "Know someone who"
     band_phrases:
       - "cooks from cookbooks?"
-      - "keeps grandma's recipes? ❤️"
-      - "always forgets the milk? 😉"
+      - "keeps grandma’s recipes?"
+      - "always forgets the milk?"
     band_text: "A friend, your sister, the neighbour with that shelf full of cookbooks: pass Fornelo on. Then their recipes will be in one place too."
     band_share_text: "Fornelo: take a photo of a recipe and it is in your recipe book, searchable and on the shopping list."
 
@@ -721,8 +711,6 @@ en:
     language_title: "Language"
     languages:
       - label: "Nederlands"
-        flag: "🇳🇱"
         href: "/"
       - label: "English"
-        flag: "🇬🇧"
         href: "/en/"

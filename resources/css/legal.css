@@ -46,7 +46,7 @@
   text-underline-offset: 2px;
 }
 .legal a:hover { color: var(--color-primary-hover); }
-.dark .legal a, .dark .legal a:hover { color: #fdba74; }
+.dark .legal a, .dark .legal a:hover { color: var(--color-primary-light); }
 
 .legal code {
   padding: 0.1em 0.35em;
@@ -90,5 +90,5 @@
 
 @media print {
   .legal { max-width: none; padding: 0; }
-  .legal-draft { border-color: #000; background: none; }
+  .legal-draft { border-color: var(--color-shadow); background: none; }
 }

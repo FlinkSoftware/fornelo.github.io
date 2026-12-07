@@ -7,6 +7,14 @@
   --font-family-display: "Fraunces", Georgia, serif;
 }
 
+/* Display heads break into even lines; running text avoids a lone word on its last line */
+h1, h2, h3, .heading-1, .heading-2, .heading-3, .heading-4, .heading-5 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
 /* H1 - the hero title */
 .heading-1 {
   font-family: var(--font-family-display);
@@ -106,30 +114,18 @@
 }
 
 /* ============================================
-   EYEBROW / LABEL TEXT
+   LABEL TEXT: the body face a step smaller, in sentence case, untracked
    ============================================ */
 
 .eyebrow {
-  font-size: 0.75rem; /* 12px */
-  font-weight: 700;
+  font-size: 0.875rem; /* 14px */
+  font-weight: 600;
   line-height: 1.5;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--color-primary-hover);
-}
-
-@media (min-width: 640px) {
-  .eyebrow {
-    font-size: 0.875rem; /* 14px */
-  }
 }
 
 .eyebrow.text-gray-500 {
   color: var(--color-gray-500);
-}
-
-.eyebrow.text-white {
-  color: rgb(255 255 255 / 0.85);
 }
 
 /* ============================================
@@ -189,7 +185,9 @@
   font-weight: 600;
   line-height: 1.5;
   letter-spacing: -0.01em;
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  transition-property: color, background-color, border-color, transform;
+  transition-duration: 0.2s;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 @media (min-width: 640px) {
@@ -203,11 +201,9 @@
    ============================================ */
 
 .badge {
-  font-size: 0.75rem; /* 12px */
-  font-weight: 700;
+  font-size: 0.875rem; /* 14px */
+  font-weight: 600;
   line-height: 1.5;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
   color: var(--color-primary);
 }
 
@@ -216,6 +212,7 @@
    ============================================ */
 
 .number-large {
+  font-variant-numeric: tabular-nums;
   font-family: var(--font-family-display);
   font-size: 2.25rem; /* 36px */
   font-weight: 700;
@@ -233,6 +230,7 @@
    button keep their phone sizes there. */
 @media (min-width: 48rem) and (max-width: 63.9375rem) {
   .pricing-card .number-large {
+    font-variant-numeric: tabular-nums;
     font-size: 2.25rem;
   }
   .pricing-card .button-primary {

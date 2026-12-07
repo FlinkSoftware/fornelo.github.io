@@ -5,14 +5,14 @@
     <div class="mx-auto max-w-7xl px-6 lg:px-8">
         <div class="text-center mb-12 sm:mb-14">
             <h2 class="heading-2">
-                {{ i18n.pricing.title_prefix }} <span class="text-primary">{{ i18n.pricing.title_highlight }}</span>
+                {{ i18n.pricing.title_prefix }} {{ i18n.pricing.title_highlight }}
             </h2>
             <p class="mx-auto mt-5 max-w-2xl body-large text-gray-700">{{ i18n.pricing.intro }}</p>
         </div>
 
         <div class="mt-10 sm:mt-12 grid grid-cols-1 gap-7 md:grid-cols-3 md:gap-4 lg:gap-7">
             {% for plan in i18n.pricing.plans %}
-            <div class="pricing-card flex flex-col rounded-2xl bg-white p-6 md:p-4 lg:p-8 transition-all {% if plan.highlighted %}shadow-lg ring-2 ring-primary relative transform lg:scale-105{% else %}shadow-sm ring-1 ring-border hover:shadow-md{% endif %}">
+            <div class="pricing-card flex flex-col rounded-2xl bg-white p-6 md:p-4 lg:p-8 transition-shadow {% if plan.highlighted %}shadow-lg ring-2 ring-primary relative transform lg:scale-105{% else %}shadow-sm ring-1 ring-border hover:shadow-md{% endif %}">
                 {% if plan.highlighted %}
                 <span class="badge absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-primary px-3 py-1 text-white">{{ i18n.pricing.popular }}</span>
                 {% endif %}
@@ -26,7 +26,7 @@
                     {% endfor %}
                 </ul>
                 <a href="{{ site.app_url }}/register"
-                    class="button-primary mt-8 block rounded-lg px-5 md:px-3 lg:px-5 py-2.5 sm:py-3 text-center transition-all {% if plan.highlighted %}bg-primary hover:bg-primary-hover shadow-lg{% else %}bg-gray-900 hover:bg-black{% endif %}">{{ plan.cta }}</a>
+                    class="button-primary mt-8 block rounded-lg px-5 md:px-3 lg:px-5 py-2.5 sm:py-3 text-center transition-colors {% if plan.highlighted %}bg-primary hover:bg-primary-hover shadow-lg{% else %}plan-quiet{% endif %}">{{ plan.cta }}</a>
             </div>
             {% endfor %}
         </div>

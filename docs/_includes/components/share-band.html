@@ -6,7 +6,7 @@
         <h2 class="heading-3">
             <span class="sr-only">{{ t.band_title }}</span>
             <span aria-hidden="true">{{ t.band_prefix }}
-                <span class="typed-slot text-primary">
+                <span class="typed-slot">
                     {% for phrase in t.band_phrases %}<span class="typed-sizer">{{ phrase }}|</span>{% endfor %}
                     <span class="typed-text" data-strike-phrases="{{ t.band_phrases | jsonify | escape }}">{{ t.band_phrases | last }}</span>
                 </span>
