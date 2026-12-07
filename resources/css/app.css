@@ -302,12 +302,13 @@ a:not([class*="btn"]):not([class*="bg-"]):hover {
   .phone-front { width: 15rem; margin-bottom: 2rem; }
 }
 
-/* Navigation: the current section or page stands out, and follows as you scroll */
+/* Navigation: the current section or page stands out, and follows as you scroll. A link to a section puts
+   its top at the top of the screen, or right under the menu where the menu stays put (lg: 4.75rem high) */
 html {
-  scroll-padding-top: 1rem;
+  scroll-padding-top: 0;
 }
 @media (min-width: 64rem) {
-  html { scroll-padding-top: 5.5rem; }
+  html { scroll-padding-top: 4.75rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
