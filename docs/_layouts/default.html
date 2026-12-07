@@ -44,7 +44,8 @@
     <link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
     <meta name="theme-color" content="#f97316">
     {% comment %}The whole stylesheet inline: one request less before the first paint. css:build writes the copy.{% endcomment %}
-    <style>{% include app.min.css %}</style>
+    <style>
+{% include hallmark-stamp.css %}{% include app.min.css %}</style>
 
     <!-- Structured data (Schema.org): the app with its three plans, and the company behind it. The plans and prices
          are the same as in _data/i18n.yml (pricing.plans) and the auth-server's fornelo.billing.prices. -->
@@ -151,12 +152,11 @@
                         </a>
                         <p class="mt-4 max-w-xs text-sm leading-7 text-gray-700">{{ i18n.footer.copy }}</p>
                         <a href="mailto:{{ site.email }}" class="mt-6 inline-flex font-semibold text-primary hover:text-primary-hover transition-colors text-sm">{{ site.email }}</a>
-                        <h3 class="mt-8 text-sm font-bold uppercase tracking-wider text-gray-900">{{ i18n.footer.language_title }}</h3>
+                        <h3 class="mt-8 text-sm font-bold text-gray-900">{{ i18n.footer.language_title }}</h3>
                         <div class="mt-4 flex flex-wrap gap-3">
                             {% for option in i18n.footer.languages %}
                             <a href="{{ option.href | relative_url }}"
                                class="inline-flex items-center gap-2 rounded-lg border border-gray-300 px-4 py-2.5 text-sm font-medium text-ink hover:border-primary hover:text-primary transition-colors{% if lang == 'nl' and option.href == '/' %} bg-gray-100 border-primary text-primary-hover{% elsif lang == 'en' and option.href == '/en/' %} bg-gray-100 border-primary text-primary-hover{% endif %}">
-                                <span aria-hidden="true">{{ option.flag }}</span>
                                 {{ option.label }}
                             </a>
                             {% endfor %}
@@ -164,7 +164,7 @@
                     </div>
 
                     <div>
-                        <h3 class="text-sm font-bold uppercase tracking-wider text-gray-900">{{ i18n.footer.quick_links_title }}</h3>
+                        <h3 class="text-sm font-bold text-gray-900">{{ i18n.footer.quick_links_title }}</h3>
                         <ul class="mt-6 space-y-3 text-sm">
                             {% for link in i18n.footer.quick_links %}
                             {% assign first = link.href | slice: 0 %}
@@ -176,7 +176,7 @@
                     </div>
 
                     <div>
-                        <h3 class="text-sm font-bold uppercase tracking-wider text-gray-900">{{ i18n.footer.app_title }}</h3>
+                        <h3 class="text-sm font-bold text-gray-900">{{ i18n.footer.app_title }}</h3>
                         <ul class="mt-6 space-y-3 text-sm">
                             {% for link in i18n.footer.app_links %}
                             <li><a href="{{ site.app_url }}{{ link.href }}" class="text-gray-700 hover:text-primary transition-colors">{{ link.label }}</a></li>
@@ -185,7 +185,7 @@
                     </div>
 
                     <div>
-                        <h3 class="text-sm font-bold uppercase tracking-wider text-gray-900">{{ i18n.footer.company_title }}</h3>
+                        <h3 class="text-sm font-bold text-gray-900">{{ i18n.footer.company_title }}</h3>
                         <p class="mt-6 max-w-xs text-sm leading-7 text-gray-700">{{ i18n.footer.company_text }}</p>
                         <address class="mt-4 text-sm not-italic leading-7 text-gray-700">
                             {{ site.company.name }}<br>
