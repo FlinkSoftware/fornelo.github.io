@@ -116,9 +116,13 @@ nl:
         video:
           src: "/video/scan-nl.mp4"
           poster: "/images/fornelo/scan-poster.webp"
+          width: 880
+          height: 880
           alt: "Fornelo leest een pagina uit: foto's geüpload, tekst herkennen, ingrediënten en stappen herkennen, klaarzetten om te zoeken"
         images:
           - src: "/images/fornelo/web-add-review.webp"
+            width: 1600
+            height: 1114
             alt: "Het uitgelezen recept Shakshuka met feta klaar om te controleren: titel, keuken, tijd, porties en de ingrediënten naast de gescande pagina"
 
       - eyebrow: "Zoeken"
@@ -130,6 +134,8 @@ nl:
           - "Een zoekopdracht is een link: bewaar hem of deel hem"
         images:
           - src: "/images/fornelo/web-search.webp"
+            width: 1600
+            height: 1114
             alt: "Zoeken naar 'courgette onder 30 minuten': Fornelo leest het als hoogstens 30 minuten en vindt drie recepten"
 
       - eyebrow: "Koken"
@@ -141,6 +147,8 @@ nl:
           - "Grote letters met de Aa-knop, scherm blijft aan"
         images:
           - src: "/images/fornelo/web-cook.webp"
+            width: 1600
+            height: 1000
             alt: "De kookmodus: stap 1 van 4 van Shakshuka met feta, een timer van 5 minuten en de ingrediënten om af te vinken"
 
       - eyebrow: "Boodschappen"
@@ -153,8 +161,12 @@ nl:
         layout: "overlap"
         images:
           - src: "/images/fornelo/web-shopping.webp"
+            width: 1600
+            height: 1114
             alt: "De boodschappenlijst met de ingrediënten van twee recepten en wat je zelf toevoegde"
           - src: "/images/fornelo/android-shopping.webp"
+            width: 600
+            height: 1339
             alt: "Dezelfde boodschappenlijst op een Android-telefoon"
             narrow: true
 
@@ -468,9 +480,13 @@ en:
         video:
           src: "/video/scan-en.mp4"
           poster: "/images/fornelo/en-scan-poster.webp"
+          width: 880
+          height: 880
           alt: "Fornelo reading a page: photos uploaded, reading the text, recognising ingredients and steps, preparing for search"
         images:
           - src: "/images/fornelo/en-web-add-review.webp"
+            width: 1600
+            height: 1114
             alt: "The recipe Shakshuka with feta that was read, ready for checking: title, cuisine, time, servings and the ingredients beside the scanned page"
 
       - eyebrow: "Search"
@@ -482,6 +498,8 @@ en:
           - "A search is a link: bookmark it or share it"
         images:
           - src: "/images/fornelo/en-web-search.webp"
+            width: 1600
+            height: 1114
             alt: "Searching for 'courgette under 30 minutes': Fornelo reads it as at most 30 minutes and finds three recipes"
 
       - eyebrow: "Cooking"
@@ -493,6 +511,8 @@ en:
           - "Large type with the Aa button, the screen stays on"
         images:
           - src: "/images/fornelo/en-web-cook.webp"
+            width: 1600
+            height: 1000
             alt: "Cooking mode: step 1 of 4 of Shakshuka with feta, a 5-minute timer and the ingredients to tick off"
 
       - eyebrow: "Shopping"
@@ -505,8 +525,12 @@ en:
         layout: "overlap"
         images:
           - src: "/images/fornelo/en-web-shopping.webp"
+            width: 1600
+            height: 1114
             alt: "The shopping list with the ingredients of two recipes and what you added yourself"
           - src: "/images/fornelo/en-android-shopping.webp"
+            width: 600
+            height: 1339
             alt: "The same shopping list on an Android phone"
             narrow: true
 

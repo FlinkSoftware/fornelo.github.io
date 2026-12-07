@@ -39,24 +39,24 @@
                         {% if feature.video %}
                         {% comment %}The processing page while a page is read, spinners and all: a silent clip that plays by itself once it is on screen (app.js);
                         the poster is the processing page, so without JavaScript or autoplay the clip is still a picture{% endcomment %}
-                        <video class="w-full rounded-xl bg-white shadow-xl ring-1 ring-black/5" poster="{{ feature.video.poster | relative_url }}" muted loop playsinline preload="none" aria-label="{{ feature.video.alt }}" data-autoplay-when-visible>
+                        <video class="w-full rounded-xl bg-white shadow-xl ring-1 ring-black/5" poster="{{ feature.video.poster | relative_url }}"{% if feature.video.width %} width="{{ feature.video.width }}" height="{{ feature.video.height }}"{% endif %} muted loop playsinline preload="none" aria-label="{{ feature.video.alt }}" data-autoplay-when-visible>
                             <source src="{{ feature.video.src | relative_url }}" type="video/mp4">
                         </video>
                         {% else %}
                         {% assign main = feature.images | first %}
                         <button type="button" class="lightbox-trigger block w-full {% if main.narrow %}max-w-sm mx-auto{% endif %} rounded-xl" data-lightbox-src="{{ main.src | relative_url }}" data-lightbox-alt="{{ main.alt }}" aria-label="{{ i18n.features.enlarge }}: {{ main.alt }}">
-                            <img src="{{ main.src | relative_url }}" srcset="{{ main.src | replace: '.webp', '-800.webp' | relative_url }} 800w, {{ main.src | relative_url }} 1600w" sizes="(min-width: 1024px) 680px, calc(100vw - 80px)" alt="{{ main.alt }}" class="w-full rounded-xl bg-white shadow-xl ring-1 ring-black/5" loading="lazy" decoding="async">
+                            <img src="{{ main.src | relative_url }}" srcset="{{ main.src | replace: '.webp', '-800.webp' | relative_url }} 800w, {{ main.src | relative_url }} 1600w" sizes="(min-width: 1024px) 680px, calc(100vw - 80px)" alt="{{ main.alt }}"{% if main.width %} width="{{ main.width }}" height="{{ main.height }}"{% endif %} class="w-full rounded-xl bg-white shadow-xl ring-1 ring-black/5" loading="lazy" decoding="async">
                         </button>
                         {% endif %}
                         {% if feature.layout == 'overlap' and feature.images.size > 0 and feature.video or feature.layout == 'overlap' and feature.images.size > 1 %}
                         {% assign second = feature.images | last %}
                         {% if second.narrow %}
                         <button type="button" class="lightbox-trigger relative -mt-16 sm:-mt-28 ml-auto mr-2 sm:-mr-4 block w-[34%] sm:w-[26%] max-w-[12rem] rounded-2xl" data-lightbox-src="{{ second.src | relative_url }}" data-lightbox-alt="{{ second.alt }}" aria-label="{{ i18n.features.enlarge }}: {{ second.alt }}">
-                            <img src="{{ second.src | relative_url }}" alt="{{ second.alt }}" class="w-full rounded-2xl bg-white shadow-2xl ring-4 ring-ink/80" loading="lazy" decoding="async">
+                            <img src="{{ second.src | relative_url }}" alt="{{ second.alt }}"{% if second.width %} width="{{ second.width }}" height="{{ second.height }}"{% endif %} class="w-full rounded-2xl bg-white shadow-2xl ring-4 ring-ink/80" loading="lazy" decoding="async">
                         </button>
                         {% else %}
                         <button type="button" class="lightbox-trigger relative -mt-12 sm:-mt-20 ml-auto mr-2 sm:-mr-4 block w-[58%] sm:w-[46%] max-w-sm rounded-xl" data-lightbox-src="{{ second.src | relative_url }}" data-lightbox-alt="{{ second.alt }}" aria-label="{{ i18n.features.enlarge }}: {{ second.alt }}">
-                            <img src="{{ second.src | relative_url }}" srcset="{{ second.src | replace: '.webp', '-800.webp' | relative_url }} 800w, {{ second.src | relative_url }} 1600w" sizes="(min-width: 1024px) 320px, 46vw" alt="{{ second.alt }}" class="w-full rounded-xl bg-white shadow-2xl ring-1 ring-black/5" loading="lazy" decoding="async">
+                            <img src="{{ second.src | relative_url }}" srcset="{{ second.src | replace: '.webp', '-800.webp' | relative_url }} 800w, {{ second.src | relative_url }} 1600w" sizes="(min-width: 1024px) 320px, 46vw" alt="{{ second.alt }}"{% if second.width %} width="{{ second.width }}" height="{{ second.height }}"{% endif %} class="w-full rounded-xl bg-white shadow-2xl ring-1 ring-black/5" loading="lazy" decoding="async">
                         </button>
                         {% endif %}
                         {% endif %}

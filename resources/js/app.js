@@ -1,11 +1,12 @@
 // Navigation: on the home page the link of the section you are reading lights up as you scroll. A link
-// covers the sections up to the next link's. Other pages get their current link from the template. A tap in
-// the mobile menu closes it.
+// covers the sections up to the next link's. Other pages, the questions' own page too, get their current link
+// from the template. A tap in the mobile menu closes it.
 (function(){
   const GROUPS = [
     ['home', ['hero-section', 'app-band', 'process-section']],
     ['features', ['feature-section', 'family-section']],
-    ['pricing', ['pricing-section', 'faq-section', 'share-section']],
+    ['pricing', ['pricing-section']],
+    ['faq', ['faq-section', 'share-section']],
   ];
 
   function setupNavigation(){
@@ -20,7 +21,8 @@
       const element = document.getElementById(id);
       if (element) sections.push({ key, element });
     }));
-    if (!sections.some((section) => section.key !== 'home')) return;
+    // Only the home page has the hero; the questions' page has the FAQ section but keeps its link from the template
+    if (!document.getElementById('hero-section')) return;
 
     let current = null;
     function mark(key){
